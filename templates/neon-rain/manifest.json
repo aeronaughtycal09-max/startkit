@@ -1,0 +1,234 @@
+{
+  "schema": "launchkit.wp-manifest/1",
+  "generated": "2026-12-09T18:50:16.185Z",
+  "builder": {
+    "name": "LaunchKit Studio",
+    "version": "1.1.0"
+  },
+  "template": {
+    "id": "neon-rain",
+    "name": "NEON RAIN — Sign On Soon",
+    "layout": "full"
+  },
+  "locked": [
+    "layout",
+    "element-order",
+    "backgrounds-and-rain",
+    "typography",
+    "colour-palette",
+    "countdown-styles",
+    "form-fields",
+    "form-delivery",
+    "smtp-captcha-credentials",
+    "referral-and-incentives",
+    "progress-and-services-faq",
+    "announcement-and-footer-notes"
+  ],
+  "email": {
+    "credentials": "wp-admin",
+    "fallback": "none",
+    "providers": []
+  },
+  "bindings": {
+    "subscribe": {
+      "selector": "#subscribe-form",
+      "handler": "plugin.subscribe",
+      "fields": [
+        {
+          "id": "email",
+          "type": "email",
+          "label": "Email address",
+          "placeholder": "you@nightcity.com",
+          "options": [],
+          "required": true,
+          "maxLength": 254
+        }
+      ]
+    },
+    "countdown": {
+      "deadline": "2027-01-23T10:00"
+    },
+    "socialProof": {
+      "enabled": true,
+      "selector": "#proof-count",
+      "handler": "plugin.socialProofCount",
+      "baseline": 10,
+      "avatarStyle": "person",
+      "prompt": ""
+    },
+    "progress": {
+      "mode": "time-projection",
+      "completed": 40,
+      "start": "2026-12-09T21:47:34"
+    }
+  },
+  "groups": [
+    {
+      "id": "launch",
+      "label": "Launch date",
+      "description": "When the countdown ends — the whole page follows.",
+      "ui": "schedule"
+    },
+    {
+      "id": "copy",
+      "label": "Text & headings",
+      "description": "The words a site owner most often needs to change.",
+      "ui": "content"
+    },
+    {
+      "id": "sections",
+      "label": "Show / hide sections",
+      "description": "Turn whole blocks off without deleting their content.",
+      "ui": "content"
+    },
+    {
+      "id": "socials",
+      "label": "Social links",
+      "description": "Add, remove and re-point the links under the form.",
+      "ui": "content"
+    },
+    {
+      "id": "brand",
+      "label": "Logo & brand",
+      "description": "Swap the image logo (text wordmarks are unchanged).",
+      "ui": "content"
+    },
+    {
+      "id": "seo",
+      "label": "Page title & meta",
+      "description": "The browser tab title and the search description.",
+      "ui": "seo"
+    }
+  ],
+  "slots": [
+    {
+      "id": "launchDate",
+      "group": "launch",
+      "kind": "date",
+      "label": "Launch date & time",
+      "hint": "Drives the countdown, calendar buttons and expiry — builder local time.",
+      "selector": "body[data-lk-launch-date], #lk-wp-slot-values",
+      "required": true,
+      "value": ""
+    },
+    {
+      "id": "headline1",
+      "group": "copy",
+      "kind": "text",
+      "label": "Headline — line 1",
+      "hint": "First line of the big sign heading.",
+      "selector": "[data-lk-slot='headline1']",
+      "maxLength": 90,
+      "value": "The sign is"
+    },
+    {
+      "id": "headline2",
+      "group": "copy",
+      "kind": "text",
+      "label": "Headline — line 2",
+      "hint": "Second line (the glowing last line by default).",
+      "selector": "[data-lk-slot='headline2']",
+      "maxLength": 90,
+      "value": "almost lit."
+    },
+    {
+      "id": "subscribeButton",
+      "group": "copy",
+      "kind": "text",
+      "label": "Signup button label",
+      "hint": "The label on the subscribe button.",
+      "selector": "[data-lk-slot='subscribeButton']",
+      "maxLength": 40,
+      "value": ""
+    },
+    {
+      "id": "emailPlaceholder",
+      "group": "copy",
+      "kind": "text",
+      "label": "Email field placeholder",
+      "hint": "The grey text inside the email input.",
+      "selector": "input[data-lk-attr~='placeholder:emailPlaceholder']",
+      "maxLength": 60,
+      "value": ""
+    },
+    {
+      "id": "countdownEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Countdown tubes",
+      "hint": "The neon countdown under the kicker.",
+      "selector": "[data-element='countdown']",
+      "value": false
+    },
+    {
+      "id": "subscribeEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Signup form",
+      "hint": "The email form and its social-proof pill.",
+      "selector": "[data-element='subscribe']",
+      "value": false
+    },
+    {
+      "id": "socialsEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Social links row",
+      "hint": "The icon row under the form (the links list below edits its targets).",
+      "selector": "[data-element='socials']",
+      "value": false
+    },
+    {
+      "id": "socials",
+      "group": "socials",
+      "kind": "socials",
+      "label": "Social links",
+      "hint": "The row under the signup form. Icon style stays as designed.",
+      "selector": "[data-element='socials']",
+      "itemLabel": "Social link",
+      "max": 8,
+      "value": [
+        {
+          "kind": "facebook",
+          "label": "Facebook",
+          "href": "http://facebook.com/"
+        },
+        {
+          "kind": "instagram",
+          "label": "Instagram",
+          "href": "https://instagram.com/"
+        }
+      ]
+    },
+    {
+      "id": "logo",
+      "group": "brand",
+      "kind": "logo",
+      "label": "Logo image",
+      "hint": "Applies when the header uses an image logo; text wordmarks are unchanged.",
+      "selector": "img.brand-logo",
+      "accept": "image/png,image/jpeg,image/webp,image/svg+xml",
+      "maxBytes": 2097152
+    },
+    {
+      "id": "pageTitle",
+      "group": "seo",
+      "kind": "text",
+      "label": "Browser tab title",
+      "hint": "Also used for the page <title> and share cards.",
+      "maxLength": 120,
+      "required": true,
+      "value": ""
+    },
+    {
+      "id": "metaDescription",
+      "group": "seo",
+      "kind": "longtext",
+      "label": "Meta description",
+      "hint": "The summary search engines and link previews show.",
+      "selector": "meta[name='description']",
+      "maxLength": 200,
+      "value": ""
+    }
+  ]
+}

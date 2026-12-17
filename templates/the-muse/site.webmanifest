@@ -1,0 +1,10 @@
+{
+  "name": "The Muse Standard — Coming soon",
+  "short_name": "The Muse Sta",
+  "description": "",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#090b14",
+  "icons": []
+}

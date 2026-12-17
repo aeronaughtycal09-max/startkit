@@ -1,0 +1,10 @@
+{
+  "name": "Table & Vine — Opening soon",
+  "short_name": "TABLE & VINE",
+  "description": "",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#16120e",
+  "theme_color": "#090b14",
+  "icons": []
+}
