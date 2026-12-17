@@ -1,0 +1,1 @@
+LaunchKit native template package v1. This is NOT an installable WordPress plugin. The next-phase importer must render these settings and bind forms to its own endpoint. No PHP backend or delivery credentials are included. Review manually edited HTML for embedded secrets before sharing.

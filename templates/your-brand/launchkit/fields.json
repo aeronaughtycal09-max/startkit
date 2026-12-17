@@ -1,0 +1,38 @@
+[
+  {
+    "key": "heading",
+    "label": "Main Heading",
+    "type": "text",
+    "default": "We’re making\nsomething\nremarkable."
+  },
+  {
+    "key": "description",
+    "label": "Description Copy",
+    "type": "text",
+    "default": "A fresh idea is taking shape. We’re putting the finishing touches on something worth the wait — and we can’t wait to share it with you."
+  },
+  {
+    "key": "brandName",
+    "label": "Brand Name",
+    "type": "text",
+    "default": "YOUR BRAND"
+  },
+  {
+    "key": "launchDate",
+    "label": "Launch Date & Time",
+    "type": "datetime",
+    "default": "2027-01-09T10:00"
+  },
+  {
+    "key": "buttonLabel",
+    "label": "Submit Button Label",
+    "type": "text",
+    "default": "Subscribe"
+  },
+  {
+    "key": "footerNote",
+    "label": "Footer Note",
+    "type": "text",
+    "default": "© 2026 YOUR BRAND · MADE WITH INTENTION"
+  }
+]

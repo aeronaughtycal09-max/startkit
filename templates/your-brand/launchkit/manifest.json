@@ -1,0 +1,12 @@
+{
+  "format": "launchkit-template",
+  "schemaVersion": 1,
+  "templateVersion": "1.1.0",
+  "name": "YOUR BRAND",
+  "entry": "index.html",
+  "settings": "launchkit/settings.json",
+  "fields": "launchkit/fields.json",
+  "bindings": "launchkit/bindings.json",
+  "runtime": "launchkit-native-v1",
+  "manualHTML": false
+}

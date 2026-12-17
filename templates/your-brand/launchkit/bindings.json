@@ -1,0 +1,85 @@
+{
+  "subscribe": {
+    "selector": "#subscribe-form",
+    "handler": "plugin.subscribe",
+    "fields": [
+      {
+        "id": "email",
+        "type": "email",
+        "label": "Email address",
+        "placeholder": "Enter your email address",
+        "options": [],
+        "required": true,
+        "maxLength": 254
+      }
+    ]
+  },
+  "countdown": {
+    "deadline": "2027-01-09T10:00"
+  },
+  "calendar": {
+    "enabled": true,
+    "deadline": "2027-01-09T10:00",
+    "durationMinutes": 60,
+    "location": ""
+  },
+  "socialProof": {
+    "enabled": true,
+    "selector": "#proof-count",
+    "handler": "plugin.socialProofCount",
+    "baseline": 20,
+    "avatarStyle": "icons"
+  },
+  "progress": {
+    "mode": "time-projection",
+    "completed": 40,
+    "start": "2026-11-25T18:34:47"
+  },
+  "faq": {
+    "enabled": false,
+    "heading": "Frequently Asked Questions",
+    "items": [
+      {
+        "id": "faq-1",
+        "q": "When do early-access invites go out?",
+        "a": "Waitlist members receive priority access 48 hours before public launch."
+      },
+      {
+        "id": "faq-2",
+        "q": "Is joining the waitlist free?",
+        "a": "Yes — reserving your spot is completely free and takes one click."
+      }
+    ]
+  },
+  "services": {
+    "enabled": true,
+    "heading": "",
+    "style": "minimal",
+    "items": [
+      {
+        "id": "service-0",
+        "icon": "bolt",
+        "title": "Built for momentum",
+        "description": "A sharper experience, designed to take you further.",
+        "image": null,
+        "href": ""
+      },
+      {
+        "id": "service-1",
+        "icon": "layers",
+        "title": "Made to connect",
+        "description": "Thoughtful details. Seamless possibilities. One new perspective.",
+        "image": null,
+        "href": ""
+      },
+      {
+        "id": "service-2",
+        "icon": "globe",
+        "title": "Open to possibility",
+        "description": "Big ideas deserve a world without limits. Let’s find yours.",
+        "image": null,
+        "href": ""
+      }
+    ]
+  }
+}
