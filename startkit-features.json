@@ -1,0 +1,152 @@
+[
+  {
+    "id": "f-countdown",
+    "name": "Live countdown timer",
+    "category": "Core"
+  },
+  {
+    "id": "f-email",
+    "name": "Email subscription & waitlist",
+    "category": "Conversion"
+  },
+  {
+    "id": "f-calendar",
+    "name": "Add to calendar buttons",
+    "category": "Conversion"
+  },
+  {
+    "id": "f-social-counter",
+    "name": "Social proof counter",
+    "category": "Social"
+  },
+  {
+    "id": "f-social-links",
+    "name": "Social media links",
+    "category": "Social"
+  },
+  {
+    "id": "f-logo",
+    "name": "Custom brand logo & mark",
+    "category": "Design"
+  },
+  {
+    "id": "f-bg-image",
+    "name": "Custom background image",
+    "category": "Design"
+  },
+  {
+    "id": "f-animated-bg",
+    "name": "Animated gradient background",
+    "category": "Design"
+  },
+  {
+    "id": "f-particles",
+    "name": "Particle & canvas effects",
+    "category": "Effects"
+  },
+  {
+    "id": "f-video-bg",
+    "name": "Video background support",
+    "category": "Media"
+  },
+  {
+    "id": "f-features-grid",
+    "name": "Features & Services grid",
+    "category": "Content"
+  },
+  {
+    "id": "f-faq",
+    "name": "FAQ accordion",
+    "category": "Content"
+  },
+  {
+    "id": "f-animations",
+    "name": "Entrance animations",
+    "category": "Effects"
+  },
+  {
+    "id": "f-typography",
+    "name": "Google fonts",
+    "category": "Design"
+  },
+  {
+    "id": "f-responsive",
+    "name": "Responsive multi-device layout",
+    "category": "Core"
+  },
+  {
+    "id": "f-before-after",
+    "name": "Before & after image reveal",
+    "category": "Media"
+  },
+  {
+    "id": "f-hotspots",
+    "name": "Interactive image hotspots",
+    "category": "Media"
+  },
+  {
+    "id": "f-gallery",
+    "name": "Image & media gallery preview",
+    "category": "Media"
+  },
+  {
+    "id": "f-testimonials",
+    "name": "Customer testimonials & quotes",
+    "category": "Social"
+  },
+  {
+    "id": "f-progress",
+    "name": "Dynamic progress bar",
+    "category": "Core"
+  },
+  {
+    "id": "f-dark-mode",
+    "name": "Light & dark mode switch",
+    "category": "Design"
+  },
+  {
+    "id": "f-audio",
+    "name": "Audio & music player",
+    "category": "Media"
+  },
+  {
+    "id": "f-pricing",
+    "name": "Early-bird pricing & tiers",
+    "category": "Conversion"
+  },
+  {
+    "id": "f-team",
+    "name": "Team & creator bio cards",
+    "category": "Content"
+  },
+  {
+    "id": "f-contact",
+    "name": "Quick contact",
+    "category": "Conversion"
+  },
+  {
+    "id": "f-multilingual",
+    "name": "Multi-language & RTL support",
+    "category": "Core"
+  },
+  {
+    "id": "f-seo",
+    "name": "SEO & social share meta tags",
+    "category": "Core"
+  },
+  {
+    "id": "f-analytics",
+    "name": "Analytics & tracking ready",
+    "category": "Core"
+  },
+  {
+    "id": "f-custom-code",
+    "name": "Custom CSS & code embed",
+    "category": "Core"
+  },
+  {
+    "id": "f-webhook",
+    "name": "Instant webhook & zapier hook",
+    "category": "Conversion"
+  }
+]

@@ -1,0 +1,805 @@
+[
+  {
+    "id": "LK-21",
+    "slug": "neon-rain",
+    "name": "Neon Rain",
+    "category": "Productivity & Workspace",
+    "tier": "Standard",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Neon Rain is coming soon.",
+    "desc": "High-converting coming soon launch kit having rain animation as background and with other features including FAQ, features section and social proof counter.",
+    "demo": "templates/neon-rain/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-seo"
+    ],
+    "highlightFeatures": [
+      "Animated Background",
+      "Instant Lead Capture",
+      "Pre-Launch Countdown"
+    ],
+    "uniqueHighlights": [
+      "Animated Background",
+      "Instant Lead Capture",
+      "Pre-Launch Countdown"
+    ],
+    "screenshots": {
+      "desktop": "templates/neon-rain/screenshots/desktop.png",
+      "tablet": "templates/neon-rain/screenshots/tablet.png",
+      "mobile": "templates/neon-rain/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LKS-01",
+    "slug": "north",
+    "name": "North",
+    "category": "General",
+    "tier": "Basic",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Something brilliant is on the horizon.",
+    "desc": "A luminous, aurora-lit launch page for modern SaaS & cloud platforms. Soft glowing gradients, floating particles, and a precision countdown build anticipation.",
+    "demo": "templates/north/index.html",
+    "features": [
+      "f-countdown",
+      "f-calendar",
+      "f-social-links",
+      "f-bg-image",
+      "f-features-grid",
+      "f-animations",
+      "f-before-after",
+      "f-email",
+      "f-social-counter",
+      "f-logo",
+      "f-video-bg",
+      "f-faq",
+      "f-typography",
+      "f-progress",
+      "f-hotspots",
+      "f-responsive"
+    ],
+    "highlightFeatures": [],
+    "uniqueHighlights": [],
+    "screenshots": {
+      "desktop": "templates/north/screenshots/desktop.png",
+      "tablet": "templates/north/screenshots/tablet.png",
+      "mobile": "templates/north/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-21",
+    "slug": "your-brand",
+    "name": "Your Brand",
+    "category": "Tech & SaaS",
+    "tier": "Standard",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Your Brand is coming soon.",
+    "desc": "A flexible, animated background coming-soon page built for any brand. Featuring a shooting stars background and Includes a countdown, waitlist, and social links. A clean starting point for custom launches.",
+    "demo": "templates/your-brand/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-seo",
+      "f-social-counter",
+      "f-bg-image",
+      "f-faq",
+      "f-animated-bg",
+      "f-typography",
+      "f-progress",
+      "f-hotspots",
+      "f-features-grid"
+    ],
+    "highlightFeatures": [
+      "Background Animation"
+    ],
+    "uniqueHighlights": [
+      "Background Animation"
+    ],
+    "screenshots": {
+      "desktop": "templates/your-brand/screenshots/desktop.png",
+      "tablet": "templates/your-brand/screenshots/tablet.png",
+      "mobile": "templates/your-brand/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-19",
+    "slug": "encore",
+    "name": "Encore",
+    "category": "General",
+    "tier": "Premium",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Encore is coming soon.",
+    "desc": "A unique ticket design coming soon launch kit configured with responsive layouts, countdown timer, privacy link and lead capture waitlist. The template has a live social proof counter embedded in ticket number.",
+    "demo": "templates/encore/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-social-counter",
+      "f-bg-image",
+      "f-video-bg",
+      "f-typography",
+      "f-before-after"
+    ],
+    "highlightFeatures": [
+      "Unique Ticket Design",
+      "Responsive",
+      "Social proof counter",
+      "Animation"
+    ],
+    "uniqueHighlights": [
+      "Unique Ticket Design",
+      "Responsive",
+      "Social proof counter",
+      "Animation"
+    ],
+    "screenshots": {
+      "desktop": "templates/encore/screenshots/desktop.png",
+      "tablet": "templates/encore/screenshots/tablet.png",
+      "mobile": "templates/encore/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-18",
+    "slug": "prebook",
+    "name": "Prebook",
+    "category": "Tech & SaaS",
+    "tier": "Premium",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Prebook is coming soon.",
+    "desc": "High-converting coming soon launch kit configured with responsive layouts, countdown timer, and lead capture waitlist. The template features a prebook week where users can book appointments for the whole week.",
+    "demo": "templates/prebook/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-social-counter",
+      "f-faq",
+      "f-typography",
+      "f-features-grid",
+      "f-hotspots",
+      "f-before-after"
+    ],
+    "highlightFeatures": [
+      "Responsive Multi-Device",
+      "Instant Lead Capture",
+      "Pre-Launch Countdown"
+    ],
+    "uniqueHighlights": [
+      "Responsive Multi-Device",
+      "Instant Lead Capture",
+      "Pre-Launch Countdown"
+    ],
+    "screenshots": {
+      "desktop": "templates/prebook/screenshots/desktop.png",
+      "tablet": "templates/prebook/screenshots/tablet.png",
+      "mobile": "templates/prebook/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-02",
+    "slug": "bloom",
+    "name": "Bloom",
+    "category": "Beauty & Wellness",
+    "tier": "Basic",
+    "accent": "#f78d74",
+    "ink": "#200e0a",
+    "headline": "Beauty, rebloomed.",
+    "desc": "An airy split-screen layout for salons, skincare and wellness brands \u2014 pairing a soft visual panel with elegant serif typography and gallery preview.",
+    "demo": "templates/bloom/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-social-counter",
+      "f-social-links",
+      "f-logo",
+      "f-bg-image",
+      "f-animated-bg",
+      "f-animations",
+      "f-typography",
+      "f-responsive",
+      "f-calendar",
+      "f-video-bg",
+      "f-faq",
+      "f-features-grid"
+    ],
+    "highlightFeatures": [],
+    "uniqueHighlights": [],
+    "screenshots": {
+      "desktop": "templates/bloom/screenshots/desktop.png",
+      "tablet": "templates/bloom/screenshots/tablet.png",
+      "mobile": "templates/bloom/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-17",
+    "slug": "pulse",
+    "name": "Pulse",
+    "category": "Tech & SaaS",
+    "tier": "Premium",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Pulse is coming soon.",
+    "desc": "High-converting coming soon launch kit configured with responsive layouts, countdown timer, and lead capture waitlist.",
+    "demo": "templates/pulse/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-social-counter",
+      "f-faq",
+      "f-typography",
+      "f-before-after",
+      "f-features-grid",
+      "f-progress",
+      "f-hotspots"
+    ],
+    "highlightFeatures": [
+      "Responsive Multi-Device",
+      "Instant Lead Capture",
+      "Pre-Launch Countdown"
+    ],
+    "uniqueHighlights": [
+      "Responsive Multi-Device",
+      "Instant Lead Capture",
+      "Pre-Launch Countdown"
+    ],
+    "screenshots": {
+      "desktop": "templates/pulse/screenshots/desktop.png",
+      "tablet": "templates/pulse/screenshots/tablet.png",
+      "mobile": "templates/pulse/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-15",
+    "slug": "vectorly",
+    "name": "Vectorly",
+    "category": "Tech & SaaS",
+    "tier": "Premium",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Vectorly is coming soon.",
+    "desc": "A terminal-inspired coming-soon page for a search product, styled like a retro OS window. A waitlist invites users to \"join from your terminal.\" Perfect for developer and search tools.",
+    "demo": "templates/vectorly/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-progress",
+      "f-social-counter",
+      "f-typography",
+      "f-faq",
+      "f-features-grid",
+      "f-hotspots"
+    ],
+    "highlightFeatures": [
+      "Unique Terminal Design",
+      "Animation"
+    ],
+    "uniqueHighlights": [
+      "Unique Terminal Design",
+      "Animation"
+    ],
+    "screenshots": {
+      "desktop": "templates/vectorly/screenshots/desktop.png",
+      "tablet": "templates/vectorly/screenshots/tablet.png",
+      "mobile": "templates/vectorly/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-14",
+    "slug": "aurae",
+    "name": "Aurae",
+    "category": "Beauty & Wellness",
+    "tier": "Standard",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Aurae is coming soon.",
+    "desc": "High-converting coming soon launch kit configured with responsive layouts, countdown timer, and lead capture waitlist.",
+    "demo": "templates/aurae/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-bg-image",
+      "f-social-counter",
+      "f-video-bg",
+      "f-typography",
+      "f-progress",
+      "f-before-after",
+      "f-hotspots",
+      "f-animations"
+    ],
+    "highlightFeatures": [
+      "Golden design"
+    ],
+    "uniqueHighlights": [
+      "Golden design"
+    ],
+    "screenshots": {
+      "desktop": "templates/aurae/screenshots/desktop.png",
+      "tablet": "templates/aurae/screenshots/tablet.png",
+      "mobile": "templates/aurae/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-13",
+    "slug": "auto2-detail-dept",
+    "name": "Detail Dept",
+    "category": "Automotive & EV Concept",
+    "tier": "Premium",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Detail Dept is coming soon.",
+    "desc": "High-converting coming soon launch kit configured with progressive checklist where the tasks are marked done as per the remaining time in launch. 6 Tasks can be added to the checklist.",
+    "demo": "templates/auto2-detail-dept/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-bg-image",
+      "f-social-counter",
+      "f-video-bg",
+      "f-before-after",
+      "f-hotspots",
+      "f-progress",
+      "f-typography"
+    ],
+    "highlightFeatures": [
+      "Progressive Checklist",
+      "Dynamic Progress Bar"
+    ],
+    "uniqueHighlights": [
+      "Progressive Checklist",
+      "Dynamic Progress Bar"
+    ],
+    "screenshots": {
+      "desktop": "templates/auto2-detail-dept/screenshots/desktop.png",
+      "tablet": "templates/auto2-detail-dept/screenshots/tablet.png",
+      "mobile": "templates/auto2-detail-dept/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-12",
+    "slug": "auto1-volt-zero",
+    "name": "Volt Zero",
+    "category": "Tech & SaaS",
+    "tier": "Standard",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Auto1 Volt Zero is coming soon.",
+    "desc": "High-converting coming soon launch kit configured with responsive layouts, countdown timer, and lead capture waitlist.",
+    "demo": "templates/auto1-volt-zero/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-seo"
+    ],
+    "highlightFeatures": [
+      "Widescreen design",
+      "Garage inspired"
+    ],
+    "uniqueHighlights": [
+      "Widescreen design",
+      "Garage inspired"
+    ],
+    "screenshots": {
+      "desktop": "templates/auto1-volt-zero/screenshots/desktop.png",
+      "tablet": "templates/auto1-volt-zero/screenshots/tablet.png",
+      "mobile": "templates/auto1-volt-zero/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-10",
+    "slug": "stay-beyond",
+    "name": "Stay Beyond",
+    "category": "Luxury, Fashion & Lifestyle",
+    "tier": "Standard",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Stay Beyond is coming soon.",
+    "desc": "A warm, editorial coming-soon page with refined luxury touch. Invites visitors to \"be part of the journey.\" Great for lifestyle, travel, and luxury brands.",
+    "demo": "templates/stay-beyond/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-seo"
+    ],
+    "highlightFeatures": [
+      "Luxury Design",
+      "In-Page Video"
+    ],
+    "uniqueHighlights": [
+      "Luxury Design",
+      "In-Page Video"
+    ],
+    "screenshots": {
+      "desktop": "templates/stay-beyond/screenshots/desktop.png",
+      "tablet": "templates/stay-beyond/screenshots/tablet.png",
+      "mobile": "templates/stay-beyond/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-20",
+    "slug": "riff",
+    "name": "Riff",
+    "category": "Tech & SaaS",
+    "tier": "Basic",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Riff is coming soon.",
+    "desc": "High-converting coming soon launch kit configured with responsive layouts, countdown timer, and lead capture waitlist.",
+    "demo": "templates/riff/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-seo"
+    ],
+    "highlightFeatures": [
+      "Responsive Multi-Device",
+      "Instant Lead Capture",
+      "Pre-Launch Countdown"
+    ],
+    "uniqueHighlights": [
+      "Responsive Multi-Device",
+      "Instant Lead Capture",
+      "Pre-Launch Countdown"
+    ],
+    "screenshots": {
+      "desktop": "templates/riff/screenshots/desktop.png",
+      "tablet": "templates/riff/screenshots/tablet.png",
+      "mobile": "templates/riff/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-03",
+    "slug": "apex",
+    "name": "Apex",
+    "category": "Automotive & EV Concept",
+    "tier": "Basic",
+    "accent": "#f59e0b",
+    "ink": "#1e1302",
+    "headline": "Fire up. Opening this winter.",
+    "desc": "A motorsport inspired template with background video. High-octane launch page with motorsport aesthetics.",
+    "demo": "templates/apex/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-counter",
+      "f-social-links",
+      "f-logo",
+      "f-bg-image",
+      "f-animated-bg",
+      "f-typography",
+      "f-responsive",
+      "f-features-grid",
+      "f-animations",
+      "f-video-bg",
+      "f-faq",
+      "f-progress",
+      "f-hotspots"
+    ],
+    "highlightFeatures": [],
+    "uniqueHighlights": [],
+    "screenshots": {
+      "desktop": "templates/apex/screenshots/desktop.png",
+      "tablet": "templates/apex/screenshots/tablet.png",
+      "mobile": "templates/apex/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-20",
+    "slug": "aurea",
+    "name": "Aurea",
+    "category": "General",
+    "tier": "Basic",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "Aurea is coming soon.",
+    "desc": "A minimalistic coming soon launch page with introduction text and configured with responsive layouts, countdown timer, social media icons and lead capture waitlist.",
+    "demo": "templates/aurea/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-bg-image",
+      "f-features-grid",
+      "f-animations",
+      "f-social-counter",
+      "f-video-bg",
+      "f-faq",
+      "f-typography",
+      "f-before-after",
+      "f-progress",
+      "f-hotspots"
+    ],
+    "highlightFeatures": [],
+    "uniqueHighlights": [],
+    "screenshots": {
+      "desktop": "templates/aurea/screenshots/desktop.png",
+      "tablet": "templates/aurea/screenshots/tablet.png",
+      "mobile": "templates/aurea/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-04",
+    "slug": "table",
+    "name": "Table",
+    "category": "Restaurant & Hospitality",
+    "tier": "Basic",
+    "accent": "#c8a261",
+    "ink": "#1b160b",
+    "headline": "Spaces that endure.",
+    "desc": "A general coming-soon page with a full-screen photo slideshow and a ribbon countdown. \"Something delicious is on its way\" builds a reservation list. Ideal for restaurants and bistros.",
+    "demo": "templates/table/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-logo",
+      "f-bg-image",
+      "f-features-grid",
+      "f-typography",
+      "f-before-after",
+      "f-gallery",
+      "f-progress",
+      "f-calendar",
+      "f-social-links",
+      "f-faq",
+      "f-video-bg",
+      "f-social-counter"
+    ],
+    "highlightFeatures": [
+      "Background Slideshow"
+    ],
+    "uniqueHighlights": [
+      "Background Slideshow"
+    ],
+    "screenshots": {
+      "desktop": "templates/table/screenshots/desktop.png",
+      "tablet": "templates/table/screenshots/tablet.png",
+      "mobile": "templates/table/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-05",
+    "slug": "signal",
+    "name": "Signal",
+    "category": "Fintech & Banking",
+    "tier": "Basic",
+    "accent": "#6366f1",
+    "ink": "#0b0c22",
+    "headline": "Next-gen money moves here.",
+    "desc": "A general category template with a beautiful clock ticking seconds animation.",
+    "demo": "templates/signal/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-counter",
+      "f-social-links",
+      "f-logo",
+      "f-animated-bg",
+      "f-features-grid",
+      "f-faq",
+      "f-animations",
+      "f-responsive",
+      "f-bg-image",
+      "f-video-bg",
+      "f-typography",
+      "f-progress",
+      "f-hotspots",
+      "f-before-after"
+    ],
+    "highlightFeatures": [],
+    "uniqueHighlights": [],
+    "screenshots": {
+      "desktop": "templates/signal/screenshots/desktop.png",
+      "tablet": "templates/signal/screenshots/tablet.png",
+      "mobile": "templates/signal/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-20",
+    "slug": "the-muse",
+    "name": "The Muse",
+    "category": "Tech & SaaS",
+    "tier": "Basic",
+    "accent": "#00f2aa",
+    "ink": "#04150e",
+    "headline": "The Muse is coming soon.",
+    "desc": "A monogram-driven, editorial coming-soon page with a lines-style countdown and progress bar. A waitlist captures early interest. Great for fashion, media, and premium lifestyle brands.",
+    "demo": "templates/the-muse/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-links",
+      "f-logo",
+      "f-responsive",
+      "f-seo"
+    ],
+    "highlightFeatures": [
+      "Responsive Multi-Device",
+      "Instant Lead Capture",
+      "Pre-Launch Countdown"
+    ],
+    "uniqueHighlights": [
+      "Responsive Multi-Device",
+      "Instant Lead Capture",
+      "Pre-Launch Countdown"
+    ],
+    "screenshots": {
+      "desktop": "templates/the-muse/screenshots/desktop.png",
+      "tablet": "templates/the-muse/screenshots/tablet.png",
+      "mobile": "templates/the-muse/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-07",
+    "slug": "vector-labs",
+    "name": "Vector Labs",
+    "category": "Aerospace & Deep Tech",
+    "tier": "Basic",
+    "accent": "#38bdf8",
+    "ink": "#051622",
+    "headline": "Intelligence, unconstrained.",
+    "desc": "A split-layout tech coming-soon page with a segmented countdown and diagonal edge. A waitlist captures early adopters. Ideal for labs, R&D, and deep-tech startups.",
+    "demo": "templates/vector-labs/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-logo",
+      "f-animated-bg",
+      "f-particles",
+      "f-features-grid",
+      "f-faq",
+      "f-animations",
+      "f-responsive",
+      "f-social-links",
+      "f-video-bg",
+      "f-social-counter",
+      "f-before-after",
+      "f-hotspots",
+      "f-progress",
+      "f-typography"
+    ],
+    "highlightFeatures": [
+      "Split Layout"
+    ],
+    "uniqueHighlights": [
+      "Split Layout"
+    ],
+    "screenshots": {
+      "desktop": "templates/vector-labs/screenshots/desktop.png",
+      "tablet": "templates/vector-labs/screenshots/tablet.png",
+      "mobile": "templates/vector-labs/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-08",
+    "slug": "new-horizons",
+    "name": "New Horizons",
+    "category": "Design Studio & Agency",
+    "tier": "Basic",
+    "accent": "#ec4899",
+    "ink": "#200613",
+    "headline": "We make brands impossible to ignore.",
+    "desc": "Electric purple chromatic aberration, kinetic typography, and portfolio teaser frames built for award-winning digital creators and creative directors.",
+    "demo": "templates/new-horizons/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-social-counter",
+      "f-social-links",
+      "f-logo",
+      "f-animated-bg",
+      "f-animations",
+      "f-typography",
+      "f-responsive",
+      "f-gallery",
+      "f-calendar",
+      "f-bg-image",
+      "f-features-grid",
+      "f-before-after",
+      "f-video-bg",
+      "f-faq",
+      "f-progress",
+      "f-hotspots"
+    ],
+    "highlightFeatures": [],
+    "uniqueHighlights": [],
+    "screenshots": {
+      "desktop": "templates/new-horizons/screenshots/desktop.png",
+      "tablet": "templates/new-horizons/screenshots/tablet.png",
+      "mobile": "templates/new-horizons/screenshots/mobile.png"
+    }
+  },
+  {
+    "id": "LK-09",
+    "slug": "nordhaus",
+    "name": "Nordhaus",
+    "category": "General",
+    "tier": "Premium",
+    "accent": "#00f2aa",
+    "ink": "#080809",
+    "headline": "A bold new beginning is coming soon.",
+    "desc": "A sleek, responsive coming-soon template engineered for modern product launches and high subscriber conversion. Built with hotspots where features of your product are highlighted.",
+    "demo": "templates/nordhaus/index.html",
+    "features": [
+      "f-countdown",
+      "f-email",
+      "f-calendar",
+      "f-social-counter",
+      "f-social-links",
+      "f-logo",
+      "f-bg-image",
+      "f-animated-bg",
+      "f-particles",
+      "f-video-bg",
+      "f-features-grid",
+      "f-faq",
+      "f-typography",
+      "f-before-after",
+      "f-responsive"
+    ],
+    "highlightFeatures": [
+      "Features Hotspots"
+    ],
+    "uniqueHighlights": [
+      "Features Hotspots"
+    ],
+    "screenshots": {
+      "desktop": "templates/nordhaus/screenshots/desktop.png",
+      "tablet": "templates/nordhaus/screenshots/tablet.png",
+      "mobile": "templates/nordhaus/screenshots/mobile.png"
+    }
+  }
+]

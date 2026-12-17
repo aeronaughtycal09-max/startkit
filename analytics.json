@@ -1,0 +1,11 @@
+{
+  "totalVisits": 0,
+  "uniqueVisits": 0,
+  "pages": {
+    "index.html": 0,
+    "standard.html": 0,
+    "premium.html": 0
+  },
+  "lastVisit": null,
+  "history": []
+}

@@ -1,0 +1,166 @@
+{
+  "site": {
+    "title": "LaunchKit \u2014 Premium Coming Soon Page Showcase",
+    "brand": "LaunchKit",
+    "badge": "STUDIO",
+    "logoImage": "",
+    "navLinks": {
+      "filters": "Filters",
+      "directory": "Directory",
+      "templates": "Templates",
+      "howToOrder": "How to order"
+    },
+    "kicker": "Coming Soon Page Generator Portfolio",
+    "headline": "Launch pages that make the wait worth it.",
+    "description": "Premium, fully responsive coming-soon pages \u2014 each one tailored with your logo, imagery, launch date and links. Explore the collection and open any live demo.",
+    "fiverrUrl": "https://www.fiverr.com",
+    "fiverrLabel": "Order on Fiverr \u2197",
+    "stats": [
+      {
+        "id": "stat-1",
+        "num": "30",
+        "label": "Templates"
+      },
+      {
+        "id": "stat-2",
+        "num": "30",
+        "label": "Features"
+      },
+      {
+        "id": "stat-3",
+        "num": "30",
+        "label": "Industries"
+      }
+    ],
+    "footer": {
+      "brand": "LaunchKit \u00b7 Premium Launch Page Studio",
+      "headline": "Need a tailored coming-soon page?",
+      "sub": "Get your custom launch page configured, branded, and delivered fast via Fiverr.",
+      "fiverrLabel": "Order on Fiverr \u2197",
+      "fiverrUrl": "https://www.fiverr.com",
+      "guarantees": [
+        "24\u201348h Delivery",
+        "100% Responsive Design",
+        "Unlimited Revisions"
+      ],
+      "copyright": "\u00a9 2026 LaunchKit Studio. All rights reserved."
+    },
+    "heroOfferings": [
+      {
+        "id": "feat-1",
+        "title": "High-Conversion Waitlists",
+        "desc": "Clean lead capture forms with instant confirmation, live counter badges, and early-access incentive triggers.",
+        "color": "#00f2aa",
+        "icon": "activity"
+      },
+      {
+        "id": "feat-2",
+        "title": "Multi-Device Precision",
+        "desc": "Pixel-perfect responsive architecture calibrated across desktop (16:10), tablet (3:4), and mobile (9:19.5).",
+        "color": "#38bdf8",
+        "icon": "monitor"
+      },
+      {
+        "id": "feat-3",
+        "title": "Cinematic Aesthetics",
+        "desc": "Luminous dark-mode noir aesthetic featuring WebGL shaders, animated particle meshes, and glowing gradients.",
+        "color": "#ffd166",
+        "icon": "star"
+      },
+      {
+        "id": "feat-4",
+        "title": "Pre-Launch Urgency",
+        "desc": "Precision real-time countdown timers, \"Add to Calendar\" (Google/iCal), and interactive capability grids.",
+        "color": "#c084fc",
+        "icon": "clock"
+      },
+      {
+        "id": "feat-5",
+        "title": "Sub-0.1s Pure Performance",
+        "desc": "Zero heavy frameworks. Pure lightweight vanilla HTML, CSS, and JS for maximum 100/100 Lighthouse performance.",
+        "color": "#fb7185",
+        "icon": "zap"
+      },
+      {
+        "id": "feat-6",
+        "title": "Turnkey Fiverr Delivery",
+        "desc": "Fast 24\u201348h custom configuration on Fiverr: branded with your logo, color palette, custom domain, and copy.",
+        "color": "#34d399",
+        "icon": "user-check"
+      }
+    ]
+  },
+  "theme": {
+    "bg": "#080809",
+    "surface": "#111114",
+    "text": "#ffffff",
+    "muted": "#888891",
+    "dim": "#52525b",
+    "border": "rgba(255, 255, 255, 0.08)",
+    "accent": "#00f2aa",
+    "fontHeading": "-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif",
+    "fontHeadingName": "Inter / Modern Sans",
+    "fontBody": "-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif",
+    "fontBodyName": "Inter",
+    "heroSize": "3.8rem",
+    "titleSize": "2.8rem",
+    "bodySize": "16px",
+    "buttonRadius": "999px",
+    "glowIntensity": 0.85,
+    "showOutlineNumbers": true,
+    "enableParallax": true,
+    "filterLogic": "AND"
+  },
+  "tierCategories": [
+    "Basic",
+    "Standard",
+    "Premium"
+  ],
+  "tierDetails": {
+    "Basic": {
+      "price": "$49",
+      "priceSubtext": "per template \u00b7 instant commercial license",
+      "badge": "TIER 01 \u00b7 ESSENTIAL LAUNCH",
+      "title": "Basic Launch Kits",
+      "description": "Lightweight, laser-focused coming soon pages built for instant deployment. Ideal for domain parking, pre-seed startups, and solo creators needing a high-converting waitlist live in minutes.",
+      "features": [
+        "Responsive Multi-Device Layout (Mobile, Tablet & Desktop)",
+        "Real-Time Countdown Timer with Zero Stutter",
+        "Email Waitlist & Instant Lead Capture Form",
+        "Social Media Links & Follower Handle Icons",
+        "Ultra-Fast Lightweight Code (< 0.1s Instant Load)",
+        "Instant Commercial License & Deployment Ready"
+      ]
+    },
+    "Standard": {
+      "price": "$99",
+      "priceSubtext": "per template \u00b7 instant commercial license",
+      "badge": "TIER 02 \u00b7 MOST POPULAR",
+      "title": "Standard Launch Kits",
+      "description": "Feature-packed, engaging pre-launch experiences designed to build massive momentum. Includes interactive highlights, dynamic background animations, calendar invites, and social proof hooks.",
+      "features": [
+        "Everything in Basic Launch Kits Tier",
+        "Interactive 6-Card Features & Capabilities Grid",
+        "Interactive FAQ Accordion Section",
+        "\"Add to Calendar\" Integration (Google Calendar & iCal)",
+        "Custom Brand Logo & Accent Color Theming",
+        "Social Proof Badges & Community Counter Telemetry"
+      ]
+    },
+    "Premium": {
+      "price": "$149",
+      "priceSubtext": "per template \u00b7 instant commercial license",
+      "badge": "TIER 03 \u00b7 ADVANCED & CMS",
+      "title": "Premium Launch Kits",
+      "description": "Cutting-edge, highly interactive flagship launch sites engineered for venture-backed startups, high-ticket products, and tier-1 product reveals.",
+      "features": [
+        "Everything in Standard & Basic Launch Kits",
+        "Custom Aurora & WebGL Shader Canvases",
+        "Interactive Floating Canvas Particle Systems",
+        "Ambient Audio & Background Sound Toggle Support",
+        "High-Definition Video Background Integration",
+        "VIP Priority 1-on-1 Fiverr Customization & Rapid Delivery"
+      ]
+    }
+  }
+}
