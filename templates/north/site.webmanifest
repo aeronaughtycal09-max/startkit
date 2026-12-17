@@ -1,0 +1,10 @@
+{
+  "name": "North — A new beginning",
+  "short_name": "N /",
+  "description": "Shaping thoughtful ideas into something extraordinary.\nA new creative studio. An entirely new perspective.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#10121b",
+  "theme_color": "#090b14",
+  "icons": []
+}

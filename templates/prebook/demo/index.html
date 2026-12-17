@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbit — Live Coming Soon Demo</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Inter',sans-serif;background:#041521;color:#fff;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;position:relative;overflow-x:hidden}
+  .glow{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,#0ea5e922 0%,transparent 70%);pointer-events:none;top:50%;left:50%;transform:translate(-50%,-50%)}
+  .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#0ea5e9;margin-bottom:24px}
+  h1{font-size:clamp(2.4rem,5vw,4.2rem);font-weight:700;line-height:1.1;letter-spacing:-0.03em;max-width:800px;margin-bottom:18px}
+  p{font-size:clamp(1rem,2vw,1.25rem);color:rgba(255,255,255,0.7);max-width:560px;line-height:1.6;margin-bottom:40px}
+  .timer{display:flex;gap:12px;margin-bottom:40px}
+  .box{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:16px 20px;border-radius:12px;min-width:80px}
+  .num{font-size:32px;font-weight:700;font-variant-numeric:tabular-nums;color:#fff}
+  .lbl{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,0.5);margin-top:4px}
+  .form{display:flex;gap:10px;width:100%;max-width:440px;position:relative}
+  input{flex:1;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);padding:14px 18px;border-radius:10px;color:#fff;font-size:15px;outline:none}
+  input:focus{border-color:#0ea5e9}
+  button{background:#0ea5e9;color:#000;border:none;padding:14px 24px;border-radius:10px;font-weight:700;font-size:15px;cursor:pointer;white-space:nowrap;transition:transform .2s}
+  button:hover{transform:scale(1.03)}
+  .back-bar{position:fixed;top:16px;left:16px;background:rgba(0,0,0,0.7);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.15);padding:8px 16px;border-radius:999px;font-size:13px;color:#fff;text-decoration:none;display:flex;align-items:center;gap:6px;z-index:99}
+  .back-bar:hover{border-color:#fff}
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <a class="back-bar" href="../../../index.html">← Back to Showcase</a>
+  <div class="badge">● LK-25 · Aerospace & Deep Tech</div>
+  <h1>Democratizing access to low Earth orbit.</h1>
+  <p>Sub-orbital launch countdown, flight trajectory canvas visualization, payload manifest teaser, and press pass requests.</p>
+  <div class="timer">
+    <div class="box"><div class="num" id="d">14</div><div class="lbl">Days</div></div>
+    <div class="box"><div class="num" id="h">08</div><div class="lbl">Hours</div></div>
+    <div class="box"><div class="num" id="m">45</div><div class="lbl">Mins</div></div>
+    <div class="box"><div class="num" id="s">30</div><div class="lbl">Secs</div></div>
+  </div>
+  <form class="form" onsubmit="event.preventDefault();alert('Thank you for subscribing to Orbit updates!')">
+    <input type="email" placeholder="Enter your email" required />
+    <button type="submit">Notify Me</button>
+  </form>
+  <script>
+    let secs = 14*86400 + 8*3600 + 45*60 + 30;
+    setInterval(() => {
+      secs = Math.max(0, secs - 1);
+      const d = Math.floor(secs / 86400);
+      const h = Math.floor((secs % 86400) / 3600);
+      const m = Math.floor((secs % 3600) / 60);
+      const s = secs % 60;
+      document.getElementById('d').textContent = String(d).padStart(2, '0');
+      document.getElementById('h').textContent = String(h).padStart(2, '0');
+      document.getElementById('m').textContent = String(m).padStart(2, '0');
+      document.getElementById('s').textContent = String(s).padStart(2, '0');
+    }, 1000);
+  </script>
+</body>
+</html>

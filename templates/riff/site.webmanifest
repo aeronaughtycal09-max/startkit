@@ -1,0 +1,10 @@
+{
+  "name": "Riff — Coming soon",
+  "short_name": "riff.",
+  "description": "Subscribe to the newsletter and stay in the loop.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#07afd4",
+  "theme_color": "#090b14",
+  "icons": []
+}
