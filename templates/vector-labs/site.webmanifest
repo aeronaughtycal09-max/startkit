@@ -1,0 +1,10 @@
+{
+  "name": "Vector Labs — Coming soon",
+  "short_name": "VECTOR / LAB",
+  "description": "Follow our next chapter.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#090b14",
+  "icons": []
+}

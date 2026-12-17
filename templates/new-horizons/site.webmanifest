@@ -1,0 +1,10 @@
+{
+  "name": "New Horizons — A new creation",
+  "short_name": "New Horizons",
+  "description": "An inspiring new company.\nOur new website will be here soon.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#090b14",
+  "theme_color": "#090b14",
+  "icons": []
+}

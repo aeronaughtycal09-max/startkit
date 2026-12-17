@@ -1,0 +1,453 @@
+{
+  "schema": "launchkit.wp-manifest/1",
+  "generated": "2026-11-22T15:41:24.334Z",
+  "builder": {
+    "name": "DebutDeck",
+    "version": "1.4.1"
+  },
+  "template": {
+    "id": "vector-launch",
+    "name": "Vector Labs — Coming soon",
+    "layout": "split-reverse"
+  },
+  "locked": [
+    "layout",
+    "grid-columns",
+    "typography",
+    "colour-palette",
+    "animations",
+    "entrance-effects",
+    "textures",
+    "section-order",
+    "countdown-style",
+    "button-shape"
+  ],
+  "email": {
+    "credentials": "wp-admin",
+    "fallback": "none",
+    "providerField": "emailProvider",
+    "providers": [
+      "mailchimp",
+      "sendgrid",
+      "brevo",
+      "convertkit",
+      "mailerlite",
+      "activecampaign",
+      "klaviyo",
+      "hubspot",
+      "getresponse",
+      "webhook"
+    ]
+  },
+  "groups": [
+    {
+      "id": "launch",
+      "label": "Launch date",
+      "description": "When the countdown ends and the page flips to live.",
+      "ui": "schedule"
+    },
+    {
+      "id": "copy",
+      "label": "Text & headings",
+      "description": "Every text field on the page, one control each.",
+      "ui": "content"
+    },
+    {
+      "id": "sections",
+      "label": "Show / hide sections",
+      "description": "Turn whole blocks off without deleting their content.",
+      "ui": "content"
+    },
+    {
+      "id": "socials",
+      "label": "Social links",
+      "description": "Add, remove and re-point social icons.",
+      "ui": "content"
+    },
+    {
+      "id": "brand",
+      "label": "Logo & brand",
+      "description": "Swap the logo or change the brand name.",
+      "ui": "content"
+    },
+    {
+      "id": "media",
+      "label": "Background media",
+      "description": "Swap the background image, video or mobile crop.",
+      "ui": "design"
+    },
+    {
+      "id": "favicon",
+      "label": "Favicon & tab",
+      "description": "Change the browser tab icon and title.",
+      "ui": "seo"
+    },
+    {
+      "id": "subscribe",
+      "label": "Email provider",
+      "description": "Connect the signup form to an email marketing service.",
+      "ui": "connect"
+    }
+  ],
+  "slots": [
+    {
+      "id": "launchDate",
+      "group": "launch",
+      "kind": "date",
+      "label": "Launch date & time",
+      "key": "launchDate",
+      "hint": "Drives the countdown, the calendar links and the live/ended state.",
+      "selector": "body[data-lk-launch-date], #lk-wp-slot-values",
+      "writable": [
+        "value"
+      ],
+      "value": "2027-01-14T10:00"
+    },
+    {
+      "id": "pageTitle",
+      "group": "copy",
+      "kind": "text",
+      "label": "Browser tab title",
+      "key": "pageTitle",
+      "hint": "Also used for the page <title>.",
+      "selector": "[data-lk-slot='pageTitle']",
+      "maxLength": 120,
+      "required": true,
+      "value": "Vector Labs — Coming soon"
+    },
+    {
+      "id": "eyebrow",
+      "group": "copy",
+      "kind": "text",
+      "label": "Eyebrow / kicker",
+      "key": "eyebrow",
+      "hint": "The small line above the heading.",
+      "selector": "[data-lk-slot='eyebrow']",
+      "maxLength": 120,
+      "value": ""
+    },
+    {
+      "id": "heading",
+      "group": "copy",
+      "kind": "longtext",
+      "label": "Main heading",
+      "key": "heading",
+      "hint": "Line breaks are preserved exactly as written.",
+      "selector": "[data-lk-slot='heading']",
+      "maxLength": 240,
+      "required": true,
+      "value": "Our website is\ncoming soon."
+    },
+    {
+      "id": "description",
+      "group": "copy",
+      "kind": "longtext",
+      "label": "Sub-heading",
+      "key": "description",
+      "hint": "The supporting paragraph under the heading.",
+      "selector": "[data-lk-slot='description']",
+      "maxLength": 400,
+      "value": "Follow our next chapter."
+    },
+    {
+      "id": "buttonLabel",
+      "group": "copy",
+      "kind": "text",
+      "label": "Subscribe button label",
+      "key": "buttonLabel",
+      "selector": "[data-lk-slot='buttonLabel']",
+      "maxLength": 40,
+      "value": "SUBSCRIBE"
+    },
+    {
+      "id": "emailPlaceholder",
+      "group": "copy",
+      "kind": "text",
+      "label": "Email field placeholder",
+      "key": "emailPlaceholder",
+      "selector": "[data-lk-slot='emailPlaceholder']",
+      "maxLength": 80,
+      "value": "Email address"
+    },
+    {
+      "id": "subscribeHeading",
+      "group": "copy",
+      "kind": "text",
+      "label": "Form heading",
+      "key": "subscribeHeading",
+      "selector": "[data-lk-slot='subscribeHeading']",
+      "maxLength": 120,
+      "value": ""
+    },
+    {
+      "id": "formNote",
+      "group": "copy",
+      "kind": "text",
+      "label": "Form note",
+      "key": "formNote",
+      "hint": "Small line under the form. Leave empty to hide.",
+      "selector": "[data-lk-slot='formNote']",
+      "maxLength": 200,
+      "value": "Only useful launch updates. No noise."
+    },
+    {
+      "id": "footerNote",
+      "group": "copy",
+      "kind": "text",
+      "label": "Footer note",
+      "key": "footerNote",
+      "selector": "[data-lk-slot='footerNote']",
+      "maxLength": 200,
+      "value": ""
+    },
+    {
+      "id": "brandName",
+      "group": "copy",
+      "kind": "text",
+      "label": "Brand name",
+      "key": "brandName",
+      "hint": "Shown when no logo image is uploaded.",
+      "selector": "[data-lk-slot='brandName']",
+      "maxLength": 60,
+      "value": "VECTOR / LABS"
+    },
+    {
+      "id": "servicesHeading",
+      "group": "copy",
+      "kind": "text",
+      "label": "Services heading",
+      "key": "servicesHeading",
+      "selector": "[data-lk-slot='servicesHeading']",
+      "maxLength": 120,
+      "value": ""
+    },
+    {
+      "id": "faqHeading",
+      "group": "copy",
+      "kind": "text",
+      "label": "FAQ heading",
+      "key": "faqHeading",
+      "selector": "[data-lk-slot='faqHeading']",
+      "maxLength": 120,
+      "value": "Frequently Asked Questions"
+    },
+    {
+      "id": "progressLabel",
+      "group": "copy",
+      "kind": "text",
+      "label": "Progress caption",
+      "key": "progressLabel",
+      "selector": "[data-lk-slot='progressLabel']",
+      "maxLength": 120,
+      "value": "Launch readiness"
+    },
+    {
+      "id": "countdownEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Countdown",
+      "key": "countdownEnabled",
+      "selector": "[data-element='countdown']",
+      "value": true
+    },
+    {
+      "id": "subscribeEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Signup form",
+      "key": "subscribeEnabled",
+      "selector": "[data-element='subscribe']",
+      "value": true
+    },
+    {
+      "id": "socialsEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Social icons",
+      "key": "socialsEnabled",
+      "selector": "[data-element='socials']",
+      "value": true
+    },
+    {
+      "id": "servicesEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Services",
+      "key": "servicesEnabled",
+      "selector": "[data-element='services']",
+      "value": false
+    },
+    {
+      "id": "faqEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "FAQ",
+      "key": "faqEnabled",
+      "selector": "[data-element='faq']",
+      "value": false
+    },
+    {
+      "id": "progressEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Launch progress bar",
+      "key": "progressEnabled",
+      "selector": "[data-element='progress']",
+      "value": false
+    },
+    {
+      "id": "calendarEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Add-to-calendar row",
+      "key": "calendarEnabled",
+      "selector": "[data-element='calendar']",
+      "value": false
+    },
+    {
+      "id": "announcementEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Announcement bar",
+      "key": "announcementEnabled",
+      "selector": "#announcement-bar",
+      "value": false
+    },
+    {
+      "id": "quickContactEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Floating contact button",
+      "key": "quickContactEnabled",
+      "selector": ".quick-contact-pill",
+      "value": false
+    },
+    {
+      "id": "legalModalEnabled",
+      "group": "sections",
+      "kind": "toggle",
+      "label": "Privacy & Terms links",
+      "key": "legalModalEnabled",
+      "value": false
+    },
+    {
+      "id": "socials",
+      "group": "socials",
+      "kind": "socials",
+      "label": "Social links",
+      "key": "socials",
+      "hint": "Add, remove, reorder or re-point. Icon style is locked.",
+      "selector": "[data-element='socials']",
+      "writable": [
+        "kind",
+        "label",
+        "href"
+      ],
+      "max": 10,
+      "itemLabel": "Social link",
+      "value": [
+        {
+          "kind": "linkedin",
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/"
+        },
+        {
+          "kind": "github",
+          "label": "Social link 2",
+          "href": ""
+        },
+        {
+          "kind": "spotify",
+          "label": "Social link 3",
+          "href": ""
+        }
+      ]
+    },
+    {
+      "id": "logo",
+      "group": "brand",
+      "kind": "logo",
+      "label": "Logo image",
+      "key": "logo",
+      "hint": "Replaces the uploaded logo. Brand-name-only sites skip this.",
+      "selector": "[data-element='logo']",
+      "writable": [
+        "image"
+      ],
+      "accept": "image/png,image/jpeg,image/webp,image/svg+xml",
+      "maxBytes": 2097152
+    },
+    {
+      "id": "background",
+      "group": "media",
+      "kind": "media",
+      "label": "Background image",
+      "key": "background",
+      "hint": "Replaces the desktop background image.",
+      "selector": ".scene-main",
+      "writable": [
+        "image"
+      ],
+      "accept": "image/png,image/jpeg,image/webp,image/avif",
+      "maxBytes": 5242880
+    },
+    {
+      "id": "mobileBackground",
+      "group": "media",
+      "kind": "media",
+      "label": "Mobile background",
+      "key": "mobileBackground",
+      "hint": "The separate portrait crop shown at 768px and below.",
+      "selector": ".scene-mobile",
+      "writable": [
+        "image",
+        "video"
+      ],
+      "accept": "image/png,image/jpeg,image/webp,video/mp4,video/webm",
+      "maxBytes": 5242880
+    },
+    {
+      "id": "favicon",
+      "group": "favicon",
+      "kind": "favicon",
+      "label": "Favicon",
+      "key": "favicon",
+      "hint": "PNG or SVG. The plugin generates 16, 32 and 180px sizes.",
+      "selector": "link[rel~='icon']",
+      "accept": "image/png,image/svg+xml,image/x-icon",
+      "maxBytes": 524288
+    },
+    {
+      "id": "emailProvider",
+      "group": "subscribe",
+      "kind": "esp",
+      "label": "Email marketing connection",
+      "hint": "The WordPress admin picks a provider and enters its API key there. No keys travel in this template.",
+      "providers": [
+        "mailchimp",
+        "sendgrid",
+        "brevo",
+        "convertkit",
+        "mailerlite",
+        "activecampaign",
+        "klaviyo",
+        "hubspot",
+        "getresponse",
+        "webhook"
+      ],
+      "credentials": "wp-admin"
+    },
+    {
+      "id": "notificationRecipient",
+      "group": "subscribe",
+      "kind": "text",
+      "label": "Notification recipient",
+      "key": "recipientEmail",
+      "hint": "Where signup notifications are sent. Editable in WordPress.",
+      "selector": "[data-lk-slot='recipientEmail']",
+      "maxLength": 160,
+      "validate": "email",
+      "value": ""
+    }
+  ]
+}

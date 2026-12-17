@@ -1,0 +1,10 @@
+{
+  "name": "Signal — Something good is coming",
+  "short_name": "SIGNAL /",
+  "description": "Get ready! Something really cool is coming!",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#d32027",
+  "theme_color": "#090b14",
+  "icons": []
+}
