@@ -1,0 +1,10 @@
+{
+  "name": "Apex Motorsport — Launching soon",
+  "short_name": "APEX\nMOTORSP",
+  "description": "Precision. Performance. A new place to follow the action.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ecf0f2",
+  "theme_color": "#090b14",
+  "icons": []
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Aurea — A warm welcome",
+  "short_name": "Auréa",
+  "description": "Since opening our doors, we have dedicated ourselves to thoughtful design, exceptional service and the little details that matter. A new chapter is almost here. We look forward to sharing it with you.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#090b14",
+  "icons": []
+}
