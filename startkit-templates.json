@@ -204,7 +204,7 @@
     "accent": "#f78d74",
     "ink": "#200e0a",
     "headline": "Beauty, rebloomed.",
-    "desc": "An airy split-screen layout for salons, skincare and wellness brands \u2014 pairing a soft visual panel with elegant serif typography and gallery preview.",
+    "desc": "An airy split-screen layout for salons, skincare and wellness brands — pairing a soft visual panel with elegant serif typography and gallery preview.",
     "demo": "templates/bloom/index.html",
     "features": [
       "f-countdown",

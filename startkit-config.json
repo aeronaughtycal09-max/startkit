@@ -1,18 +1,26 @@
 {
   "site": {
-    "title": "StartKit Studio \u2014 Premium Websites & Launch Kits for Instagram Brands",
-    "brand": "StartKit Studio",
-    "badge": "STARTKIT",
-    "logoImage": "",
+    "title": "StartKit Studio — Modern Start Kits & Templates Showcase",
+    "brand": "StartKit",
+    "badge": "STUDIO",
+    "logoWidth": 36,
+    "logoImage": "logo-sks.png",
     "navLinks": {
       "filters": "Filters",
       "directory": "Directory",
       "templates": "Templates",
       "howToOrder": "How to order"
     },
-    "kicker": "STARTKIT STUDIO \u00b7 INSTAGRAM PORTFOLIO",
+    "kicker": "STARTKIT STUDIO · COMING SOON TEMPLATES",
+    "heroPills": [
+      "WordPress Ready",
+      "Shopify Ready"
+    ],
     "headline": "Launch pages that make the wait worth it.",
-    "description": "Premium, fully responsive coming-soon pages \u2014 each one tailored with your logo, imagery, launch date and links. Explore the collection and open any live demo.",
+    "description": "Premium, fully responsive coming-soon pages — each one tailored with your logo, imagery, launch date and links. Explore the collection and open any live demo.",
+    "dmUrl": "https://www.instagram.com/startkitstudio/",
+    "dmLabel": "DM to get started",
+    "instagramHandle": "@startkit.studio",
     "heroOfferings": [
       {
         "id": "feat-1",
@@ -52,7 +60,7 @@
       {
         "id": "feat-6",
         "title": "Turnkey 24h Delivery",
-        "desc": "Fast 24\u201348h custom configuration: branded with your logo, color palette, custom domain, and copy.",
+        "desc": "Fast 24–48h custom configuration: branded with your logo, color palette, custom domain, and copy.",
         "color": "#34d399",
         "icon": "user-check"
       },
@@ -80,31 +88,28 @@
       {
         "id": "stat-2",
         "num": "30",
-        "label": "E-Commerce Features"
+        "label": "Curated Features"
       },
       {
         "id": "stat-3",
         "num": "30",
-        "label": "Store Niches"
+        "label": "Niche Categories"
       }
     ],
     "footer": {
-      "brand": "StartKit Studio \u00b7 Premium Instagram Showcase",
-      "headline": "Ready to turn your followers into paying clients?",
-      "sub": "Send us a direct message on Instagram to claim your template. Custom delivery within 24\u201348 hours.",
-      "dmLabel": "DM to get started \u2197",
-      "dmUrl": "https://ig.me/m/startkit.studio",
+      "brand": "StartKit · Premium Start Page Studio",
+      "headline": "Ready to launch your Start Kit?",
+      "sub": "Send us a direct message on Instagram to claim your template. Custom delivery within 24–48 hours.",
+      "dmLabel": "DM to get started ↗",
+      "dmUrl": "https://www.instagram.com/startkitstudio/",
       "guarantees": [
-        "24\u201348h Turnkey DM Delivery",
-        "100% Mobile & In-App Browser Ready",
-        "Direct 1-on-1 DM Collaboration",
-        "Satisfaction Guaranteed"
+        "24–48h Turnkey Delivery",
+        "100% Responsive Design",
+        "Direct Instagram DM Support",
+        "Unlimited Revisions"
       ],
-      "copyright": "\u00a9 2026 StartKit Studio. All rights reserved."
-    },
-    "dmUrl": "https://ig.me/m/startkit.studio",
-    "dmLabel": "DM to get started",
-    "instagramHandle": "@startkit.studio"
+      "copyright": "© 2026 StartKit Studio. Commercial License."
+    }
   },
   "theme": {
     "bg": "#080809",
@@ -135,55 +140,60 @@
   "tierDetails": {
     "Basic": {
       "filename": "index.html",
-      "badge": "BASIC STORE KITS",
-      "title": "Basic Launch Kits",
-      "desc": "Clean, ultra-fast launch templates designed for creators and new brands starting on Instagram.",
+      "badge": "TIER 01 · BASIC START KITS",
+      "title": "Basic Start Kits",
+      "desc": "Essential Start Kit templates calibrated for fast launching, lean catalogs, and high-conversion landing pages.",
       "accent": "#96bf48",
       "price": "$10",
-      "priceSubtext": "per template \u00b7 Turnkey zip package & setup guide",
-      "icon": "\u26a1",
+      "priceSubtext": "per template · turnkey zip & setup guide",
+      "icon": "⚡",
       "features": [
-        "Full HTML5 / CSS3 / Vanilla JS Source Code",
-        "Instagram In-App Browser & Mobile Optimized",
-        "Integrated \"DM to Order\" Direct Link Actions",
-        "Newsletter Waitlist & Lead Capture Form",
-        "Social Media Links & Instagram Story Highlights",
-        "Turnkey Zip Archive & 5-Minute Setup Guide"
+        "Modern High-Performance Web Architecture",
+        "FAQ and features sections",
+        "Mobile-First Responsive Layouts",
+        "Waitlist + Notification",
+        "Social Media Icons",
+        "Dynamic Progress Bars",
+        "Google Fonts"
       ]
     },
     "Standard": {
       "filename": "standard.html",
-      "badge": "STANDARD STORE KITS",
-      "title": "Standard Launch Kits",
-      "desc": "Conversion-focused kits for established creators and businesses needing custom branding and fast 24h delivery.",
+      "badge": "TIER 02 · MOST POPULAR",
+      "title": "Standard Start Kits",
+      "desc": "Feature-packed templates with color swatches, drawers, upsells, and custom branding.",
       "accent": "#38bdf8",
       "price": "$25",
-      "priceSubtext": "per template \u00b7 24h custom branding & DM delivery",
-      "icon": "\ud83d\ude80",
+      "priceSubtext": "per template · 24h custom branding & delivery",
+      "icon": "🚀",
       "features": [
-        "Everything in Basic Launch Kits",
-        "Interactive Product Showcase & Service Pricing Cards",
-        "FAQ Accordion & Customer Review Testimonials",
-        "Custom Palette & Typography Matched to Your Instagram Feed",
-        "Turnkey 24h Instagram DM Setup: Logo, Palette & Bio Links"
+        "Interactive Background Animations",
+        "Background video support",
+        "Waitlist + Notification emails",
+        "Custom Announcement Bar",
+        "Google Fonts",
+        "Quick Contact (WhatsApp)",
+        "Add to Calender"
       ]
     },
     "Premium": {
       "filename": "premium.html",
-      "badge": "PREMIUM STORE KITS",
-      "title": "Premium Flagship Launch Kits",
-      "desc": "Flagship multi-section showcase templates with high-impact visual design, video backgrounds, and VIP 1-on-1 DM customization.",
+      "badge": "TIER 03 · FLAGSHIP KITS",
+      "title": "Premium Start Kits",
+      "desc": "High-conversion luxury and boutique Start Kit templates featuring cinematic video headers, currency switchers, and VIP DM setup.",
       "accent": "#ffd166",
       "price": "$40",
-      "priceSubtext": "per template \u00b7 VIP priority 1-on-1 Instagram DM build",
-      "icon": "\ud83d\udc51",
+      "priceSubtext": "per template · VIP Layouts",
+      "icon": "👑",
       "features": [
-        "Everything in Standard Launch Kits",
-        "Cinematic Video Hero Header & Audio Toggle",
-        "Dynamic Client Booking & Calendar Embed Support",
-        "Multi-Product Carousel & Digital Download Delivery Flow",
-        "VIP Priority 1-on-1 Instagram DM Customization & Full Setup"
+        "Interactive layouts as per your industry",
+        "Urgency Countdown & Dynamic progress bar",
+        "FAQ and Features section",
+        "Hotspots and Task completion layouts",
+        "Social proof counter",
+        "Video background support"
       ]
     }
-  }
+  },
+  "showFilters": false
 }
