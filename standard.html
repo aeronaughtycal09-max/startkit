@@ -1685,9 +1685,30 @@ body::before {
     height: 40px !important;
     box-sizing: border-box !important;
   }
-  .frame-lap { width: 70% !important; left: 0% !important; top: 3% !important; }
-  .frame-tab { width: 30% !important; right: 8% !important; bottom: 0% !important; }
-  .frame-ph { width: 19% !important; right: -1% !important; bottom: -2% !important; }
+  /* Scaled laptop and tablet frames on tablet (<= 860px) */
+  .frame-lap { width: 64% !important; left: 0% !important; top: 4% !important; }
+  .lap-lid {
+    padding: 6px 6px 9px !important;
+    border-radius: 10px 10px 2px 2px !important;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.8) !important;
+  }
+  .lap-screen { border-radius: 6px !important; }
+  .lap-base {
+    height: 9px !important;
+    border-radius: 0 0 10px 10px !important;
+  }
+  .lap-notch { width: 44px !important; height: 3px !important; }
+
+  .frame-tab { width: 28% !important; right: 8% !important; bottom: 0% !important; }
+  .tab-bz {
+    padding: 5px !important;
+    border-radius: 14px !important;
+    border-width: 1.6px !important;
+    box-shadow: -10px 18px 40px rgba(0, 0, 0, 0.8) !important;
+  }
+  .tab-screen { border-radius: 10px !important; }
+
+  .frame-ph { width: 18% !important; right: -0.5% !important; bottom: -2% !important; }
 }
 
 /* 3. MOBILE PHONE VIEWPORT (<= 580px) */
@@ -1726,9 +1747,34 @@ body::before {
     justify-content: center !important;
     text-align: center !important;
   }
-  .frame-lap { width: 72% !important; left: -2% !important; top: 2% !important; }
-  .frame-tab { width: 32% !important; right: 4% !important; bottom: 0% !important; }
-  .frame-ph { width: 20% !important; right: -3% !important; bottom: -2% !important; }
+  /* Reduced tablet and laptop frames on mobile (<= 580px) matching smartphone geometry */
+  .device-stage {
+    aspect-ratio: 16 / 10.5 !important;
+    margin: 0 auto 24px !important;
+  }
+  .frame-lap { width: 62% !important; left: 0% !important; top: 5% !important; }
+  .lap-lid {
+    padding: 3.2px 3.2px 5px !important;
+    border-radius: 6.5px 6.5px 2px 2px !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.85) !important;
+  }
+  .lap-screen { border-radius: 4px !important; }
+  .lap-base {
+    height: 5px !important;
+    border-radius: 0 0 6.5px 6.5px !important;
+  }
+  .lap-notch { width: 24px !important; height: 1.8px !important; }
+
+  .frame-tab { width: 27% !important; right: 7% !important; bottom: 0% !important; }
+  .tab-bz {
+    padding: 3px !important;
+    border-radius: 9px !important;
+    border-width: 1.2px !important;
+    box-shadow: -6px 12px 24px rgba(0, 0, 0, 0.85) !important;
+  }
+  .tab-screen { border-radius: 6.5px !important; }
+
+  .frame-ph { width: 18% !important; right: -1% !important; bottom: -2% !important; }
   .item-body {
     gap: 20px !important;
     margin-top: 22px !important;
@@ -2394,8 +2440,23 @@ svg {
   position: relative;
 }
 
-/* Tablet Device Scaling (<= 860px) */
+/* Tablet Device Scaling (<= 860px) - Laptop, Tablet & Smartphone */
 @media (max-width: 860px) {
+  .lap-lid {
+    padding: 6px 6px 9px !important;
+    border-radius: 10px 10px 2px 2px !important;
+  }
+  .lap-screen { border-radius: 6px !important; }
+  .lap-base { height: 9px !important; border-radius: 0 0 10px 10px !important; }
+  .lap-notch { width: 44px !important; height: 3px !important; }
+
+  .tab-bz {
+    padding: 5px !important;
+    border-radius: 14px !important;
+    border-width: 1.6px !important;
+  }
+  .tab-screen { border-radius: 10px !important; }
+
   .ph-bz {
     border-radius: 13px !important;
     padding: 3px !important;
@@ -2412,8 +2473,25 @@ svg {
   }
 }
 
-/* Mobile Phone Device Scaling (<= 580px): Realistic iPhone geometry with crisp vertical sides, NEVER a capsule */
+/* Mobile Phone Device Scaling (<= 580px): Reduced laptop & tablet frames similar to smartphone */
 @media (max-width: 580px) {
+  .lap-lid {
+    padding: 3.2px 3.2px 5px !important;
+    border-radius: 6.5px 6.5px 2px 2px !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.85) !important;
+  }
+  .lap-screen { border-radius: 4px !important; }
+  .lap-base { height: 5px !important; border-radius: 0 0 6.5px 6.5px !important; }
+  .lap-notch { width: 24px !important; height: 1.8px !important; }
+
+  .tab-bz {
+    padding: 3px !important;
+    border-radius: 9px !important;
+    border-width: 1.2px !important;
+    box-shadow: -6px 12px 24px rgba(0, 0, 0, 0.85) !important;
+  }
+  .tab-screen { border-radius: 6.5px !important; }
+
   .ph-bz {
     border-radius: 9.5px !important;
     padding: 2.2px !important;
@@ -2428,6 +2506,36 @@ svg {
     height: 3.2px !important;
     top: 3px !important;
   }
+}
+
+@media (max-width: 420px) {
+  .device-stage {
+    aspect-ratio: 16 / 11 !important;
+  }
+  .frame-lap { width: 60% !important; left: 0% !important; top: 6% !important; }
+  .lap-lid {
+    padding: 2.2px 2.2px 3.8px !important;
+    border-radius: 5px 5px 1.5px 1.5px !important;
+  }
+  .lap-screen { border-radius: 3px !important; }
+  .lap-base { height: 4px !important; border-radius: 0 0 5px 5px !important; }
+  .lap-notch { width: 18px !important; height: 1.5px !important; }
+
+  .frame-tab { width: 26% !important; right: 6% !important; bottom: 0% !important; }
+  .tab-bz {
+    padding: 2.2px !important;
+    border-radius: 7.5px !important;
+    border-width: 1px !important;
+  }
+  .tab-screen { border-radius: 5.5px !important; }
+
+  .frame-ph { width: 17.5% !important; right: -1% !important; bottom: -2% !important; }
+  .ph-bz {
+    border-radius: 8px !important;
+    padding: 1.8px !important;
+    border-width: 1.2px !important;
+  }
+  .ph-screen { border-radius: 5.5px !important; }
 }
 
 /* ==========================================================================
@@ -2476,33 +2584,89 @@ svg {
   padding: 0 0 10px 0;
   background: transparent;
 }
+.mobile-tier-pills-bar {
+  display: none;
+  padding: 0 0 12px 0;
+  background: transparent;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
 .mobile-tier-pills-inner {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 6px;
-  background: rgba(18, 18, 24, 0.72);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  background: rgba(18, 18, 24, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 999px;
-  padding: 4px;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  padding: 3px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 .mobile-tier-pill {
+  min-width: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  padding: 7px 4px;
+  gap: 3.5px;
+  padding: 6.5px 3px;
   border-radius: 999px;
   text-decoration: none;
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 700;
   color: #a1a1aa;
   background: transparent;
   border: 1px solid transparent;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
   white-space: nowrap;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.mobile-tier-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@media (max-width: 380px) {
+  .mobile-tier-pills-inner {
+    gap: 2px;
+    padding: 2.5px;
+  }
+  .mobile-tier-pill {
+    font-size: 9.5px;
+    gap: 2.5px;
+    padding: 5.5px 2px;
+  }
+  .mobile-tier-dot {
+    width: 4px;
+    height: 4px;
+  }
+  .mobile-tier-price-chip {
+    font-size: 8px;
+    padding: 0.5px 3px;
+  }
+}
+@media (max-width: 330px) {
+  .mobile-tier-pill {
+    font-size: 8.5px;
+    gap: 1.5px;
+    padding: 4.5px 1px;
+  }
+  .mobile-tier-dot {
+    display: none;
+  }
+}
+
+/* Hide Quick Templates Directory on Mobile when toggled */
+@media (max-width: 768px) {
+  .directory-section.hide-on-mobile {
+    display: none !important;
+  }
 }
 .mobile-tier-pill:hover {
   color: #ffffff;
@@ -2943,7 +3107,7 @@ svg {
 <span>Included in all Standard Start Kits</span>
 </div>
 <div class="cat-feat-pill-grid">
-<span class="cat-feat-pill">Interactive Background Animations</span><span class="cat-feat-pill">Background video support</span><span class="cat-feat-pill">Waitlist + Notification emails</span><span class="cat-feat-pill">Custom Announcement Bar</span><span class="cat-feat-pill">Google Fonts</span><span class="cat-feat-pill">Quick Contact (WhatsApp)</span><span class="cat-feat-pill">Add to Calender</span>
+<span class="cat-feat-pill">Everything in Basic Tier ($10)</span><span class="cat-feat-pill">Interactive Feature Filter & Multi-Tag Search</span><span class="cat-feat-pill">Variant Color Swatches & Dynamic Image Switching</span><span class="cat-feat-pill">Lead Capture & Conversion Engine</span><span class="cat-feat-pill">Custom Announcement Bar & Alert Banner</span><span class="cat-feat-pill">24h DM Setup: Logo, Typography & Accent Colors</span>
 </div>
 </div>
 </div>
@@ -2977,7 +3141,7 @@ svg {
 <span class="cat-nav-title">Premium Start Kits</span>
 <div class="cat-nav-meta-row">
 <span class="cat-nav-price-chip">$40</span>
-<span class="cat-nav-badge">7 Templates</span>
+<span class="cat-nav-badge">6 Templates</span>
 </div>
 </div>
 </a>
@@ -4068,9 +4232,9 @@ svg {
 <div class="footer-bottom">
 <div class="footer-brand-wrap">
 <div class="logo-mark" style="width:28px;height:auto"><img alt="StartKit Studio" class="brand-logo-img" src="logo-sks.png"/></div>
-<span class="footer-brand">StartKit · Premium Start Page Studio</span>
+<span class="footer-brand">StartKit · Premium Pre-Launch Pages</span>
 </div>
-<span class="footer-copyright">© 2026 StartKit Studio. Commercial License.</span>
+<span class="footer-copyright">© 2026 StartKit Studio</span>
 </div>
 </div>
 </footer>
@@ -4118,7 +4282,7 @@ svg {
 <span class="mobile-tier-name">Premium Start Kits</span>
 
 </div>
-<div class="mobile-tier-sub">Flagship luxury templates · 7 designs</div>
+<div class="mobile-tier-sub">Flagship luxury templates · 6 designs</div>
 </div>
 <div class="mobile-tier-price">$40</div>
 </a>

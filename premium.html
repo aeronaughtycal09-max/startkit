@@ -1685,9 +1685,30 @@ body::before {
     height: 40px !important;
     box-sizing: border-box !important;
   }
-  .frame-lap { width: 70% !important; left: 0% !important; top: 3% !important; }
-  .frame-tab { width: 30% !important; right: 8% !important; bottom: 0% !important; }
-  .frame-ph { width: 19% !important; right: -1% !important; bottom: -2% !important; }
+  /* Scaled laptop and tablet frames on tablet (<= 860px) */
+  .frame-lap { width: 64% !important; left: 0% !important; top: 4% !important; }
+  .lap-lid {
+    padding: 6px 6px 9px !important;
+    border-radius: 10px 10px 2px 2px !important;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.8) !important;
+  }
+  .lap-screen { border-radius: 6px !important; }
+  .lap-base {
+    height: 9px !important;
+    border-radius: 0 0 10px 10px !important;
+  }
+  .lap-notch { width: 44px !important; height: 3px !important; }
+
+  .frame-tab { width: 28% !important; right: 8% !important; bottom: 0% !important; }
+  .tab-bz {
+    padding: 5px !important;
+    border-radius: 14px !important;
+    border-width: 1.6px !important;
+    box-shadow: -10px 18px 40px rgba(0, 0, 0, 0.8) !important;
+  }
+  .tab-screen { border-radius: 10px !important; }
+
+  .frame-ph { width: 18% !important; right: -0.5% !important; bottom: -2% !important; }
 }
 
 /* 3. MOBILE PHONE VIEWPORT (<= 580px) */
@@ -1726,9 +1747,34 @@ body::before {
     justify-content: center !important;
     text-align: center !important;
   }
-  .frame-lap { width: 72% !important; left: -2% !important; top: 2% !important; }
-  .frame-tab { width: 32% !important; right: 4% !important; bottom: 0% !important; }
-  .frame-ph { width: 20% !important; right: -3% !important; bottom: -2% !important; }
+  /* Reduced tablet and laptop frames on mobile (<= 580px) matching smartphone geometry */
+  .device-stage {
+    aspect-ratio: 16 / 10.5 !important;
+    margin: 0 auto 24px !important;
+  }
+  .frame-lap { width: 62% !important; left: 0% !important; top: 5% !important; }
+  .lap-lid {
+    padding: 3.2px 3.2px 5px !important;
+    border-radius: 6.5px 6.5px 2px 2px !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.85) !important;
+  }
+  .lap-screen { border-radius: 4px !important; }
+  .lap-base {
+    height: 5px !important;
+    border-radius: 0 0 6.5px 6.5px !important;
+  }
+  .lap-notch { width: 24px !important; height: 1.8px !important; }
+
+  .frame-tab { width: 27% !important; right: 7% !important; bottom: 0% !important; }
+  .tab-bz {
+    padding: 3px !important;
+    border-radius: 9px !important;
+    border-width: 1.2px !important;
+    box-shadow: -6px 12px 24px rgba(0, 0, 0, 0.85) !important;
+  }
+  .tab-screen { border-radius: 6.5px !important; }
+
+  .frame-ph { width: 18% !important; right: -1% !important; bottom: -2% !important; }
   .item-body {
     gap: 20px !important;
     margin-top: 22px !important;
@@ -2394,8 +2440,23 @@ svg {
   position: relative;
 }
 
-/* Tablet Device Scaling (<= 860px) */
+/* Tablet Device Scaling (<= 860px) - Laptop, Tablet & Smartphone */
 @media (max-width: 860px) {
+  .lap-lid {
+    padding: 6px 6px 9px !important;
+    border-radius: 10px 10px 2px 2px !important;
+  }
+  .lap-screen { border-radius: 6px !important; }
+  .lap-base { height: 9px !important; border-radius: 0 0 10px 10px !important; }
+  .lap-notch { width: 44px !important; height: 3px !important; }
+
+  .tab-bz {
+    padding: 5px !important;
+    border-radius: 14px !important;
+    border-width: 1.6px !important;
+  }
+  .tab-screen { border-radius: 10px !important; }
+
   .ph-bz {
     border-radius: 13px !important;
     padding: 3px !important;
@@ -2412,8 +2473,25 @@ svg {
   }
 }
 
-/* Mobile Phone Device Scaling (<= 580px): Realistic iPhone geometry with crisp vertical sides, NEVER a capsule */
+/* Mobile Phone Device Scaling (<= 580px): Reduced laptop & tablet frames similar to smartphone */
 @media (max-width: 580px) {
+  .lap-lid {
+    padding: 3.2px 3.2px 5px !important;
+    border-radius: 6.5px 6.5px 2px 2px !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.85) !important;
+  }
+  .lap-screen { border-radius: 4px !important; }
+  .lap-base { height: 5px !important; border-radius: 0 0 6.5px 6.5px !important; }
+  .lap-notch { width: 24px !important; height: 1.8px !important; }
+
+  .tab-bz {
+    padding: 3px !important;
+    border-radius: 9px !important;
+    border-width: 1.2px !important;
+    box-shadow: -6px 12px 24px rgba(0, 0, 0, 0.85) !important;
+  }
+  .tab-screen { border-radius: 6.5px !important; }
+
   .ph-bz {
     border-radius: 9.5px !important;
     padding: 2.2px !important;
@@ -2428,6 +2506,36 @@ svg {
     height: 3.2px !important;
     top: 3px !important;
   }
+}
+
+@media (max-width: 420px) {
+  .device-stage {
+    aspect-ratio: 16 / 11 !important;
+  }
+  .frame-lap { width: 60% !important; left: 0% !important; top: 6% !important; }
+  .lap-lid {
+    padding: 2.2px 2.2px 3.8px !important;
+    border-radius: 5px 5px 1.5px 1.5px !important;
+  }
+  .lap-screen { border-radius: 3px !important; }
+  .lap-base { height: 4px !important; border-radius: 0 0 5px 5px !important; }
+  .lap-notch { width: 18px !important; height: 1.5px !important; }
+
+  .frame-tab { width: 26% !important; right: 6% !important; bottom: 0% !important; }
+  .tab-bz {
+    padding: 2.2px !important;
+    border-radius: 7.5px !important;
+    border-width: 1px !important;
+  }
+  .tab-screen { border-radius: 5.5px !important; }
+
+  .frame-ph { width: 17.5% !important; right: -1% !important; bottom: -2% !important; }
+  .ph-bz {
+    border-radius: 8px !important;
+    padding: 1.8px !important;
+    border-width: 1.2px !important;
+  }
+  .ph-screen { border-radius: 5.5px !important; }
 }
 
 /* ==========================================================================
@@ -2476,33 +2584,89 @@ svg {
   padding: 0 0 10px 0;
   background: transparent;
 }
+.mobile-tier-pills-bar {
+  display: none;
+  padding: 0 0 12px 0;
+  background: transparent;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
 .mobile-tier-pills-inner {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 6px;
-  background: rgba(18, 18, 24, 0.72);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  background: rgba(18, 18, 24, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 999px;
-  padding: 4px;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  padding: 3px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 .mobile-tier-pill {
+  min-width: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  padding: 7px 4px;
+  gap: 3.5px;
+  padding: 6.5px 3px;
   border-radius: 999px;
   text-decoration: none;
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 700;
   color: #a1a1aa;
   background: transparent;
   border: 1px solid transparent;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
   white-space: nowrap;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.mobile-tier-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@media (max-width: 380px) {
+  .mobile-tier-pills-inner {
+    gap: 2px;
+    padding: 2.5px;
+  }
+  .mobile-tier-pill {
+    font-size: 9.5px;
+    gap: 2.5px;
+    padding: 5.5px 2px;
+  }
+  .mobile-tier-dot {
+    width: 4px;
+    height: 4px;
+  }
+  .mobile-tier-price-chip {
+    font-size: 8px;
+    padding: 0.5px 3px;
+  }
+}
+@media (max-width: 330px) {
+  .mobile-tier-pill {
+    font-size: 8.5px;
+    gap: 1.5px;
+    padding: 4.5px 1px;
+  }
+  .mobile-tier-dot {
+    display: none;
+  }
+}
+
+/* Hide Quick Templates Directory on Mobile when toggled */
+@media (max-width: 768px) {
+  .directory-section.hide-on-mobile {
+    display: none !important;
+  }
 }
 .mobile-tier-pill:hover {
   color: #ffffff;
@@ -2914,7 +3078,7 @@ svg {
 <span class="live-pulse-dot"></span>
 <span>TIER 03 · FLAGSHIP KITS</span>
 </span>
-<span class="cat-hero-count">7 Templates Available</span>
+<span class="cat-hero-count">6 Templates Available</span>
 </div>
 <div class="cat-hero-main">
 <div class="cat-hero-text-col">
@@ -2927,7 +3091,7 @@ svg {
 <div class="hero-price-divider"></div>
 <div class="hero-price-meta">
 <span class="hero-price-title">Turnkey Setup</span>
-<span class="hero-price-sub">per template · VIP Layouts</span>
+<span class="hero-price-sub">per template · VIP priority 1-on-1 DM customization</span>
 </div>
 </div>
 <a class="hero-dm-btn" href="https://www.instagram.com/startkitstudio/" rel="noopener noreferrer" target="_blank">
@@ -2943,7 +3107,7 @@ svg {
 <span>Included in all Premium Start Kits</span>
 </div>
 <div class="cat-feat-pill-grid">
-<span class="cat-feat-pill">Interactive layouts as per your industry</span><span class="cat-feat-pill">Urgency Countdown & Dynamic progress bar</span><span class="cat-feat-pill">FAQ and Features section</span><span class="cat-feat-pill">Hotspots and Task completion layouts</span><span class="cat-feat-pill">Social proof counter</span><span class="cat-feat-pill">Video background support</span>
+<span class="cat-feat-pill">Everything in Standard & Basic Tiers ($10 & $25)</span><span class="cat-feat-pill">Cinematic Hero Video & Interactive Parallax Banners</span><span class="cat-feat-pill">Multi-Currency & International Switcher</span><span class="cat-feat-pill">Urgency Countdown & Scarcity Badges</span><span class="cat-feat-pill">Customer Review Showcase & Photo Gallery</span><span class="cat-feat-pill">VIP Priority 1-on-1 DM Customization & Turnkey Setup</span>
 </div>
 </div>
 </div>
@@ -2977,7 +3141,7 @@ svg {
 <span class="cat-nav-title">Premium Start Kits</span>
 <div class="cat-nav-meta-row">
 <span class="cat-nav-price-chip">$40</span>
-<span class="cat-nav-badge">7 Templates</span>
+<span class="cat-nav-badge">6 Templates</span>
 </div>
 </div>
 </a>
@@ -2999,7 +3163,7 @@ svg {
 </div>
 <div class="dir-toggle-text">
 <span class="dir-title">Quick Template Directory</span>
-<span class="dir-count-chip">7 Templates · Click to browse</span>
+<span class="dir-count-chip">6 Templates · Click to browse</span>
 </div>
 </div>
 <div class="dir-toggle-right">
@@ -3025,34 +3189,8 @@ svg {
 </tr>
 </thead>
 <tbody>
-<tr class="dir-row" data-tid="cue-zero" onclick="scrollToTemplate('cue-zero', event);">
-<td class="dir-num-cell">01</td>
-<td>
-<div class="dir-name-wrap">
-<a class="dir-name-link" href="#template-cue-zero" onclick="scrollToTemplate('cue-zero', event);" title="Scroll to Cue Zero">
-<span class="accent-dot" style="background:#00f2aa;color:#00f2aa"></span>
-<strong>Cue Zero</strong>
-</a>
-</div>
-</td>
-<td><span class="dir-cat-badge">Tech & SaaS</span></td>
-<td><span class="dir-tier-pill tier-premium">Premium</span></td>
-<td><span class="dir-price-pill">$40</span></td>
-<td style="text-align:right">
-<div class="dir-actions-cell">
-<a class="dir-scroll-btn" href="#template-cue-zero" onclick="scrollToTemplate('cue-zero', event);" title="Scroll to Cue Zero showcase card">
-<span>View</span>
-<svg viewBox="0 0 24 24"><path d="M12 5v14M19 12l-7 7-7-7"></path></svg>
-</a>
-<a class="dir-demo-btn" href="templates/cue-zero/index.html" onclick="event.stopPropagation();" rel="noopener noreferrer" target="_blank" title="Open live template demo in new tab">
-<span>Live Demo</span>
-<svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7V17"></path></svg>
-</a>
-</div>
-</td>
-</tr>
 <tr class="dir-row" data-tid="encore" onclick="scrollToTemplate('encore', event);">
-<td class="dir-num-cell">02</td>
+<td class="dir-num-cell">01</td>
 <td>
 <div class="dir-name-wrap">
 <a class="dir-name-link" href="#template-encore" onclick="scrollToTemplate('encore', event);" title="Scroll to Encore">
@@ -3078,7 +3216,7 @@ svg {
 </td>
 </tr>
 <tr class="dir-row" data-tid="prebook" onclick="scrollToTemplate('prebook', event);">
-<td class="dir-num-cell">03</td>
+<td class="dir-num-cell">02</td>
 <td>
 <div class="dir-name-wrap">
 <a class="dir-name-link" href="#template-prebook" onclick="scrollToTemplate('prebook', event);" title="Scroll to Prebook">
@@ -3104,7 +3242,7 @@ svg {
 </td>
 </tr>
 <tr class="dir-row" data-tid="pulse" onclick="scrollToTemplate('pulse', event);">
-<td class="dir-num-cell">04</td>
+<td class="dir-num-cell">03</td>
 <td>
 <div class="dir-name-wrap">
 <a class="dir-name-link" href="#template-pulse" onclick="scrollToTemplate('pulse', event);" title="Scroll to Pulse">
@@ -3130,7 +3268,7 @@ svg {
 </td>
 </tr>
 <tr class="dir-row" data-tid="vectorly" onclick="scrollToTemplate('vectorly', event);">
-<td class="dir-num-cell">05</td>
+<td class="dir-num-cell">04</td>
 <td>
 <div class="dir-name-wrap">
 <a class="dir-name-link" href="#template-vectorly" onclick="scrollToTemplate('vectorly', event);" title="Scroll to Vectorly">
@@ -3156,7 +3294,7 @@ svg {
 </td>
 </tr>
 <tr class="dir-row" data-tid="auto2-detail-dept" onclick="scrollToTemplate('auto2-detail-dept', event);">
-<td class="dir-num-cell">06</td>
+<td class="dir-num-cell">05</td>
 <td>
 <div class="dir-name-wrap">
 <a class="dir-name-link" href="#template-auto2-detail-dept" onclick="scrollToTemplate('auto2-detail-dept', event);" title="Scroll to Detail Dept">
@@ -3182,7 +3320,7 @@ svg {
 </td>
 </tr>
 <tr class="dir-row" data-tid="nordhaus" onclick="scrollToTemplate('nordhaus', event);">
-<td class="dir-num-cell">07</td>
+<td class="dir-num-cell">06</td>
 <td>
 <div class="dir-name-wrap">
 <a class="dir-name-link" href="#template-nordhaus" onclick="scrollToTemplate('nordhaus', event);" title="Scroll to Nordhaus">
@@ -3215,175 +3353,14 @@ svg {
 </section>
 
 <div class="templates-showcase-container">
-<section class="template-item" data-number="01" data-slug="cue-zero" data-template-id="LK-22" id="template-cue-zero" style="--t-accent:#00f2aa;--t-ink:#04150e;">
-<span id="cue-zero" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
-<span id="template-cue-zero" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
-<span id="template-01" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
-<span id="template-LK-22" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
-<div class="item-head">
-<div class="item-head-left">
-<div class="outline-num">01</div>
-<div>
-<div class="item-meta">
-<span class="accent-dot" style="background:#00f2aa;color:#00f2aa"></span>
-<span>LK-22 · Tech & SaaS</span>
-</div>
-<h2 class="item-title">Cue Zero</h2>
-</div>
-</div>
-<div class="item-actions">
-<span class="item-category-tag tier-premium">Premium</span>
-<span class="item-price-tag">$40</span>
-<a class="demo-btn" href="templates/cue-zero/index.html" rel="noopener noreferrer" target="_blank">
-<span>View Live Demo</span>
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24"><line x1="7" x2="17" y1="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-</a>
-<a class="claim-btn" href="https://www.instagram.com/startkitstudio/" rel="noopener noreferrer" target="_blank"><svg fill="none" height="13" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" width="13"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg><span>Claim ($40)</span></a></div>
-</div>
-<div class="device-stage">
-<div class="frame-lap">
-<div class="lap-lid"><div class="lap-screen"><div class="screen-inner"><img alt="Cue Zero Desktop" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="templates/cue-zero/screenshots/desktop.png"/>
-<div class="sim-screen" style="display:none;background:linear-gradient(145deg, #04150e 0%, #080809 100%)">
-<div class="sim-glow" style="background:radial-gradient(circle, #00f2aa28 0%, transparent 65%)"></div>
-<div class="sim-top">
-<span class="sim-logo-dot" style="background:#00f2aa"></span>
-<span class="sim-logo-txt">Cue Zero</span>
-</div>
-<div class="sim-center">
-<div class="sim-kicker" style="color:#00f2aa">Tech & SaaS</div>
-<div class="sim-title">Cue Zero is coming soon.</div>
-<div class="sim-timer">
-<div class="sim-box"><div class="sim-val">14</div><div class="sim-lbl">D</div></div>
-<div class="sim-box"><div class="sim-val">08</div><div class="sim-lbl">H</div></div>
-<div class="sim-box"><div class="sim-val">45</div><div class="sim-lbl">M</div></div>
-<div class="sim-box"><div class="sim-val">30</div><div class="sim-lbl">S</div></div>
-</div>
-<div class="sim-form">
-<span class="sim-input">Enter your email</span>
-<span class="sim-btn" style="background:#00f2aa;color:#080809">Notify Me</span>
-</div>
-</div>
-</div>
-</div></div></div>
-<div class="lap-base"><div class="lap-notch"></div></div>
-</div>
-<div class="frame-tab">
-<div class="tab-bz"><div class="tab-screen"><div class="screen-inner"><img alt="Cue Zero Tablet" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="templates/cue-zero/screenshots/tablet.png"/>
-<div class="sim-screen" style="display:none;background:linear-gradient(145deg, #04150e 0%, #080809 100%)">
-<div class="sim-glow" style="background:radial-gradient(circle, #00f2aa28 0%, transparent 65%)"></div>
-<div class="sim-top">
-<span class="sim-logo-dot" style="background:#00f2aa"></span>
-<span class="sim-logo-txt">Cue Zero</span>
-</div>
-<div class="sim-center">
-<div class="sim-kicker" style="color:#00f2aa">Tech & SaaS</div>
-<div class="sim-title">Cue Zero is coming soon.</div>
-<div class="sim-timer">
-<div class="sim-box"><div class="sim-val">14</div><div class="sim-lbl">D</div></div>
-<div class="sim-box"><div class="sim-val">08</div><div class="sim-lbl">H</div></div>
-<div class="sim-box"><div class="sim-val">45</div><div class="sim-lbl">M</div></div>
-<div class="sim-box"><div class="sim-val">30</div><div class="sim-lbl">S</div></div>
-</div>
-<div class="sim-form">
-<span class="sim-input">Enter your email</span>
-<span class="sim-btn" style="background:#00f2aa;color:#080809">Notify Me</span>
-</div>
-</div>
-</div>
-</div></div></div>
-</div>
-<div class="frame-ph">
-<div class="ph-bz"><div class="ph-notch"></div><div class="ph-screen"><div class="screen-inner"><img alt="Cue Zero Mobile" decoding="async" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" src="templates/cue-zero/screenshots/mobile.png"/>
-<div class="sim-screen" style="display:none;background:linear-gradient(145deg, #04150e 0%, #080809 100%)">
-<div class="sim-glow" style="background:radial-gradient(circle, #00f2aa28 0%, transparent 65%)"></div>
-<div class="sim-top">
-<span class="sim-logo-dot" style="background:#00f2aa"></span>
-<span class="sim-logo-txt">Cue Zero</span>
-</div>
-<div class="sim-center">
-<div class="sim-kicker" style="color:#00f2aa">Tech & SaaS</div>
-<div class="sim-title">Cue Zero is coming soon.</div>
-<div class="sim-timer">
-<div class="sim-box"><div class="sim-val">14</div><div class="sim-lbl">D</div></div>
-<div class="sim-box"><div class="sim-val">08</div><div class="sim-lbl">H</div></div>
-<div class="sim-box"><div class="sim-val">45</div><div class="sim-lbl">M</div></div>
-<div class="sim-box"><div class="sim-val">30</div><div class="sim-lbl">S</div></div>
-</div>
-<div class="sim-form">
-<span class="sim-input">Enter your email</span>
-<span class="sim-btn" style="background:#00f2aa;color:#080809">Notify Me</span>
-</div>
-</div>
-</div>
-</div></div></div>
-</div>
-</div>
-<div class="item-body ">
-<div class="item-desc-col">
-<p>High-converting coming soon launch kit configured with progressive checklist where the tasks are marked done as per the remaining time in launch. 6 Tasks can be added to the checklist.</p>
-<div class="unique-highlights-box"><span class="unique-highlights-label">Unique Capabilities</span><div class="unique-badge-grid"><span class="unique-pill"><svg fill="currentColor" height="11" stroke="none" viewBox="0 0 24 24" width="11"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><span>Dynamic Progress bar</span></span><span class="unique-pill"><svg fill="currentColor" height="11" stroke="none" viewBox="0 0 24 24" width="11"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><span>Progressive checklist</span></span></div></div>
-<div class="device-tags">
-<span class="device-tag">Desktop 16:10</span>
-<span class="device-tag">Tablet 3:4</span>
-<span class="device-tag">Mobile 9:19.5</span>
-</div>
-</div>
-<div class="item-features-col">
-              <div class="features-head">
-                <div class="features-head-title">
-                  <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                  <span>Included Capabilities</span>
-                </div>
-                <span class="features-badge-tag">Ready to Deploy</span>
-              </div>
-              <div class="features-grid">
-              <div class="feat-item">
-                <div class="feat-check"><svg viewBox="0 0 14 14"><polyline points="3 7.2 5.5 9.6 10.8 4.2"></polyline></svg></div>
-                <span class="feat-name">Live countdown timer</span>
-              </div>
-            
-              <div class="feat-item">
-                <div class="feat-check"><svg viewBox="0 0 14 14"><polyline points="3 7.2 5.5 9.6 10.8 4.2"></polyline></svg></div>
-                <span class="feat-name">Email subscription & waitlist</span>
-              </div>
-            
-              <div class="feat-item">
-                <div class="feat-check"><svg viewBox="0 0 14 14"><polyline points="3 7.2 5.5 9.6 10.8 4.2"></polyline></svg></div>
-                <span class="feat-name">Add to calendar buttons</span>
-              </div>
-            
-              <div class="feat-item">
-                <div class="feat-check"><svg viewBox="0 0 14 14"><polyline points="3 7.2 5.5 9.6 10.8 4.2"></polyline></svg></div>
-                <span class="feat-name">Social media links</span>
-              </div>
-            
-              <div class="feat-item">
-                <div class="feat-check"><svg viewBox="0 0 14 14"><polyline points="3 7.2 5.5 9.6 10.8 4.2"></polyline></svg></div>
-                <span class="feat-name">Custom brand logo & mark</span>
-              </div>
-            
-              <div class="feat-item">
-                <div class="feat-check"><svg viewBox="0 0 14 14"><polyline points="3 7.2 5.5 9.6 10.8 4.2"></polyline></svg></div>
-                <span class="feat-name">Responsive multi-device layout</span>
-              </div>
-            
-              <div class="feat-item">
-                <div class="feat-check"><svg viewBox="0 0 14 14"><polyline points="3 7.2 5.5 9.6 10.8 4.2"></polyline></svg></div>
-                <span class="feat-name">SEO & social share meta tags</span>
-              </div>
-            </div>
-            </div>
-</div>
-</section>
-
-<section class="template-item" data-number="02" data-slug="encore" data-template-id="LK-19" id="template-encore" style="--t-accent:#00f2aa;--t-ink:#04150e;">
+<section class="template-item" data-number="01" data-slug="encore" data-template-id="LK-19" id="template-encore" style="--t-accent:#00f2aa;--t-ink:#04150e;">
 <span id="encore" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-encore" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
-<span id="template-02" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
+<span id="template-01" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-LK-19" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <div class="item-head">
 <div class="item-head-left">
-<div class="outline-num">02</div>
+<div class="outline-num">01</div>
 <div>
 <div class="item-meta">
 <span class="accent-dot" style="background:#00f2aa;color:#00f2aa"></span>
@@ -3557,14 +3534,14 @@ svg {
 </div>
 </section>
 
-<section class="template-item" data-number="03" data-slug="prebook" data-template-id="LK-18" id="template-prebook" style="--t-accent:#00f2aa;--t-ink:#04150e;">
+<section class="template-item" data-number="02" data-slug="prebook" data-template-id="LK-18" id="template-prebook" style="--t-accent:#00f2aa;--t-ink:#04150e;">
 <span id="prebook" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-prebook" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
-<span id="template-03" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
+<span id="template-02" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-LK-18" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <div class="item-head">
 <div class="item-head-left">
-<div class="outline-num">03</div>
+<div class="outline-num">02</div>
 <div>
 <div class="item-meta">
 <span class="accent-dot" style="background:#00f2aa;color:#00f2aa"></span>
@@ -3743,14 +3720,14 @@ svg {
 </div>
 </section>
 
-<section class="template-item" data-number="04" data-slug="pulse" data-template-id="LK-17" id="template-pulse" style="--t-accent:#00f2aa;--t-ink:#04150e;">
+<section class="template-item" data-number="03" data-slug="pulse" data-template-id="LK-17" id="template-pulse" style="--t-accent:#00f2aa;--t-ink:#04150e;">
 <span id="pulse" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-pulse" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
-<span id="template-04" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
+<span id="template-03" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-LK-17" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <div class="item-head">
 <div class="item-head-left">
-<div class="outline-num">04</div>
+<div class="outline-num">03</div>
 <div>
 <div class="item-meta">
 <span class="accent-dot" style="background:#00f2aa;color:#00f2aa"></span>
@@ -3934,14 +3911,14 @@ svg {
 </div>
 </section>
 
-<section class="template-item" data-number="05" data-slug="vectorly" data-template-id="LK-15" id="template-vectorly" style="--t-accent:#00f2aa;--t-ink:#04150e;">
+<section class="template-item" data-number="04" data-slug="vectorly" data-template-id="LK-15" id="template-vectorly" style="--t-accent:#00f2aa;--t-ink:#04150e;">
 <span id="vectorly" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-vectorly" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
-<span id="template-05" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
+<span id="template-04" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-LK-15" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <div class="item-head">
 <div class="item-head-left">
-<div class="outline-num">05</div>
+<div class="outline-num">04</div>
 <div>
 <div class="item-meta">
 <span class="accent-dot" style="background:#00f2aa;color:#00f2aa"></span>
@@ -4120,14 +4097,14 @@ svg {
 </div>
 </section>
 
-<section class="template-item" data-number="06" data-slug="auto2-detail-dept" data-template-id="LK-13" id="template-auto2-detail-dept" style="--t-accent:#00f2aa;--t-ink:#04150e;">
+<section class="template-item" data-number="05" data-slug="auto2-detail-dept" data-template-id="LK-13" id="template-auto2-detail-dept" style="--t-accent:#00f2aa;--t-ink:#04150e;">
 <span id="auto2-detail-dept" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-auto2-detail-dept" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
-<span id="template-06" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
+<span id="template-05" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-LK-13" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <div class="item-head">
 <div class="item-head-left">
-<div class="outline-num">06</div>
+<div class="outline-num">05</div>
 <div>
 <div class="item-meta">
 <span class="accent-dot" style="background:#00f2aa;color:#00f2aa"></span>
@@ -4311,14 +4288,14 @@ svg {
 </div>
 </section>
 
-<section class="template-item" data-number="07" data-slug="nordhaus" data-template-id="LK-09" id="template-nordhaus" style="--t-accent:#00f2aa;--t-ink:#080809;">
+<section class="template-item" data-number="06" data-slug="nordhaus" data-template-id="LK-09" id="template-nordhaus" style="--t-accent:#00f2aa;--t-ink:#080809;">
 <span id="nordhaus" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-nordhaus" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
-<span id="template-07" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
+<span id="template-06" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <span id="template-LK-09" style="position:relative;top:-96px;display:block;visibility:hidden;height:0;margin:0;padding:0"></span>
 <div class="item-head">
 <div class="item-head-left">
-<div class="outline-num">07</div>
+<div class="outline-num">06</div>
 <div>
 <div class="item-meta">
 <span class="accent-dot" style="background:#00f2aa;color:#00f2aa"></span>
@@ -4537,9 +4514,9 @@ svg {
 <div class="footer-bottom">
 <div class="footer-brand-wrap">
 <div class="logo-mark" style="width:28px;height:auto"><img alt="StartKit Studio" class="brand-logo-img" src="logo-sks.png"/></div>
-<span class="footer-brand">StartKit · Premium Start Page Studio</span>
+<span class="footer-brand">StartKit · Premium Pre-Launch Pages</span>
 </div>
-<span class="footer-copyright">© 2026 StartKit Studio. Commercial License.</span>
+<span class="footer-copyright">© 2026 StartKit Studio</span>
 </div>
 </div>
 </footer>
@@ -4587,7 +4564,7 @@ svg {
 <span class="mobile-tier-name">Premium Start Kits</span>
 <span class="mobile-tier-active-badge">ACTIVE</span>
 </div>
-<div class="mobile-tier-sub">Flagship luxury templates · 7 designs</div>
+<div class="mobile-tier-sub">Flagship luxury templates · 6 designs</div>
 </div>
 <div class="mobile-tier-price">$40</div>
 </a>
